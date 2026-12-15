@@ -1,368 +1,368 @@
 {
-  "appName": {
-    "message": "Poe Trade Plus"
-  },
-  "appDesc": {
-    "message": "Förbättrar Path of Exile-handelswebbplatsen med bokmärken, historik och resultatverktyg."
-  },
-  "actionTitle": {
-    "message": "Poe Trade Plus"
-  },
-  "search_tradeFallback": {
-    "message": "Söka"
-  },
-  "history_untitledSearch": {
-    "message": "Namnlös sökning"
-  },
-  "history_title": {
-    "message": "Historia"
-  },
-  "history_clearAll": {
-    "message": "Rensa alla"
-  },
-  "history_empty": {
-    "message": "Ingen historia än."
-  },
-  "history_loading": {
-    "message": "Laddar historik..."
-  },
-  "history_error": {
-    "message": "Det gick inte att ladda historiken."
-  },
-  "history_today": {
-    "message": "I dag"
-  },
-  "history_yesterday": {
-    "message": "I går"
-  },
-  "history_older": {
-    "message": "Äldre"
-  },
-  "history_clearConfirmTitle": {
-    "message": "Rensa historik"
-  },
-  "history_clearConfirmMessage": {
-    "message": "Rensa alla sparade sökningar?"
-  },
-  "history_clearConfirm": {
-    "message": "Rensa"
-  },
-  "history_cancel": {
-    "message": "Avboka"
-  },
-  "history_open": {
-    "message": "Öppna sökning"
-  },
-  "history_retry": {
-    "message": "Försöka igen"
-  },
-  "pinned_title": {
-    "message": "Fäst"
-  },
-  "pinned_scrollTo": {
-    "message": "Bläddra till"
-  },
-  "pinned_unpin": {
-    "message": "Lossa"
-  },
-  "pinned_collapse": {
-    "message": "Kollapsa"
-  },
-  "pinned_expand": {
-    "message": "Expandera"
-  },
-  "pinned_clear": {
-    "message": "Rensa alla"
-  },
-  "pinned_empty": {
-    "message": "Inga fästa objekt än. Använd knappen Pin på handelsresultat."
-  },
-  "pinned_sessionNote": {
-    "message": "Fästa objekt rensas när du startar en ny sökning eller laddar om sidan."
-  },
-  "bookmarks_new": {
-    "message": "Ny"
-  },
-  "bookmarks_newFolderTitle": {
-    "message": "Ny mapp"
-  },
-  "bookmarks_emptyEyebrow": {
-    "message": "Bokmärken"
-  },
-  "bookmarks_emptyTitle": {
-    "message": "Skapa din första mapp"
-  },
-  "bookmarks_emptyDescription": {
-    "message": "Spara dina mest använda handelssökningar i mappar så att du snabbt kan öppna dem igen senare."
-  },
-  "bookmarks_folderNamePlaceholder": {
-    "message": "Mappnamn"
-  },
-  "bookmarks_folderNameRequired": {
-    "message": "Mappnamn krävs."
-  },
-  "bookmarks_cancel": {
-    "message": "Avboka"
-  },
-  "bookmarks_saveFolder": {
-    "message": "Spara mapp"
-  },
-  "bookmarks_chooseIcon": {
-    "message": "Välj en mappikon"
-  },
-  "bookmarks_noIcon": {
-    "message": "Ingen ikon"
-  },
-  "bookmarks_currencies": {
-    "message": "Valutor"
-  },
-  "bookmarks_ascendancies": {
-    "message": "Ascendanser"
-  },
-  "bookmarks_folderCreated": {
-    "message": "Mapp skapad"
-  },
-  "bookmarks_folderRenamed": {
-    "message": "Mappen har bytt namn"
-  },
-  "bookmarks_folderDeleted": {
-    "message": "Mapp raderad"
-  },
-  "bookmarks_renameFolder": {
-    "message": "Byt namn på mapp"
-  },
-  "bookmarks_deleteFolder": {
-    "message": "Ta bort mapp"
-  },
-  "bookmarks_deleteFolderTitle": {
-    "message": "Ta bort mapp?"
-  },
-  "bookmarks_deleteFolderMessage": {
-    "message": "Detta tar permanent bort mappen och dess sparade sökningar."
-  },
-  "bookmarks_confirmDelete": {
-    "message": "Radera"
-  },
-  "bookmarks_expand": {
-    "message": "Expandera"
-  },
-  "bookmarks_exportFolder": {
-    "message": "Exportera mapp"
-  },
-  "bookmarks_duplicateFolder": {
-    "message": "Dubblettmapp"
-  },
-  "bookmarks_archiveCompleted": {
-    "message": "Arkivera genomförda sökningar"
-  },
-  "bookmarks_archiveFolder": {
-    "message": "Arkivera hela mappen"
-  },
-  "bookmarks_restoreFolder": {
-    "message": "Återställ mapp"
-  },
-  "bookmarks_restoreArchivedBookmarks": {
-    "message": "Återställ arkiverade sökningar"
-  },
-  "bookmarks_collapse": {
-    "message": "Kollapsa"
-  },
-  "bookmarks_archived": {
-    "message": "Arkiverad"
-  },
-  "bookmarks_showArchivedFolders": {
-    "message": "Visa arkiverade mappar"
-  },
-  "bookmarks_showActiveFolders": {
-    "message": "Visa aktiva mappar"
-  },
-  "bookmarks_moveFolderUp": {
-    "message": "Flytta mappen uppåt"
-  },
-  "bookmarks_moveFolderDown": {
-    "message": "Flytta mappen nedåt"
-  },
-  "bookmarks_folderMoved": {
-    "message": "Mappordning uppdaterad"
-  },
-  "bookmarks_loading": {
-    "message": "Belastning…"
-  },
-  "bookmarks_noFolders": {
-    "message": "Inga mappar ännu."
-  },
-  "bookmarks_noBookmarks": {
-    "message": "Inga bokmärken i den här mappen."
-  },
-  "bookmarks_bookmarkNamePlaceholder": {
-    "message": "Bokmärkes namn"
-  },
-  "bookmarks_bookmarkNameRequired": {
-    "message": "Bokmärkesnamn krävs."
-  },
-  "bookmarks_renameBookmark": {
-    "message": "Byt namn på bokmärke"
-  },
-  "bookmarks_saveBookmark": {
-    "message": "Spara bokmärke"
-  },
-  "bookmarks_bookmarkSaved": {
-    "message": "Lade till \"{title}\" i mappen"
-  },
-  "bookmarks_saveCurrentSearch": {
-    "message": "Spara aktuell sökning"
-  },
-  "bookmarks_saveCurrentSearchPending": {
-    "message": "Sparande…"
-  },
-  "bookmarks_saveCurrentSearchNotOnTradePage": {
-    "message": "Inte på en handelssida."
-  },
-  "bookmarks_saveCurrentSearchSelectFolder": {
-    "message": "Välj en mapp för att spara den aktuella sökningen."
-  },
-  "bookmarks_saveCurrentSearchFallbackTitle": {
-    "message": "Handel"
-  },
-  "bookmarks_saveCurrentSearchFailed": {
-    "message": "Det gick inte att spara sökningen"
-  },
-  "bookmarks_bookmarkRenamed": {
-    "message": "Bokmärket har bytt namn"
-  },
-  "bookmarks_deleteBookmark": {
-    "message": "Ta bort bokmärke"
-  },
-  "bookmarks_deleteBookmarkTitle": {
-    "message": "Ta bort bokmärke?"
-  },
-  "bookmarks_deleteBookmarkMessage": {
-    "message": "Detta raderar den sparade sökningen permanent."
-  },
-  "bookmarks_bookmarkDeleted": {
-    "message": "Bokmärket har tagits bort"
-  },
-  "bookmarks_duplicateBookmark": {
-    "message": "Duplicera bokmärke"
-  },
-  "bookmarks_bookmarkDuplicated": {
-    "message": "Bokmärket duplicerat"
-  },
-  "bookmarks_bookmarkMoved": {
-    "message": "Bokmärket har flyttats"
-  },
-  "bookmarks_reorderBookmark": {
-    "message": "Ändra ordning på bokmärke"
-  },
-  "bookmarks_moveBookmark": {
-    "message": "Flytta bokmärke"
-  },
-  "bookmarks_moveBookmarkTo": {
-    "message": "Flytta till"
-  },
-  "bookmarks_moveBookmarkToRoot": {
-    "message": "mapprot"
-  },
-  "bookmarks_moveBookmarkUp": {
-    "message": "Flytta upp"
-  },
-  "bookmarks_moveBookmarkDown": {
-    "message": "Flytta ner"
-  },
-  "bookmarks_archiveBookmark": {
-    "message": "Arkivbokmärke"
-  },
-  "bookmarks_restoreBookmark": {
-    "message": "Återställ bokmärke"
-  },
-  "bookmarks_bookmarkArchived": {
-    "message": "Bokmärket arkiverat"
-  },
-  "bookmarks_bookmarkRestored": {
-    "message": "Bokmärket återställt"
-  },
-  "bookmarks_updateBookmark": {
-    "message": "Uppdatera till aktuell sökning"
-  },
-  "bookmarks_bookmarkLocationUnavailable": {
-    "message": "Aktuell handelsplats är inte tillgänglig"
-  },
-  "bookmarks_bookmarkUpdated": {
-    "message": "Bokmärket har uppdaterats"
-  },
-  "bookmarks_moreActions": {
-    "message": "Fler åtgärder"
-  },
-  "bookmarks_openBookmark": {
-    "message": "Öppna denna sökning"
-  },
-  "bookmarks_copyBookmarkUrl": {
-    "message": "Kopiera URL"
-  },
-  "bookmarks_openBookmarkNewTab": {
-    "message": "Öppna i ny flik"
-  },
-  "bookmarks_openBookmarkLive": {
-    "message": "Öppna livesökning"
-  },
-  "bookmarks_openAllNoBookmarks": {
-    "message": "Inga aktiva sökningar att öppna."
-  },
-  "bookmarks_openAllOpenedTabs": {
-    "message": "Öppnade {count} sökningar på bakgrundsflikar."
-  },
-  "bookmarks_openAllFailed": {
-    "message": "Det gick inte att öppna alla sökningar ({opened}/{count})."
-  },
-  "bookmarks_markBookmarkComplete": {
-    "message": "Markera som komplett"
-  },
-  "bookmarks_markBookmarkPending": {
-    "message": "Markera som väntande"
-  },
-  "bookmarks_addCategory": {
-    "message": "Lägg till kategori"
-  },
-  "bookmarks_uncategorized": {
-    "message": "Okategoriserad"
-  },
-  "bookmarks_categoryNamePlaceholder": {
-    "message": "Kategorinamn"
-  },
-  "bookmarks_categoryNameRequired": {
-    "message": "Kategorinamn krävs."
-  },
-  "bookmarks_saveCategory": {
-    "message": "Spara kategori"
-  },
-  "bookmarks_categoryCreated": {
-    "message": "Kategori skapad"
-  },
-  "bookmarks_categoryRenamed": {
-    "message": "Kategori bytt namn"
-  },
-  "bookmarks_categoryDeleted": {
-    "message": "Kategori raderad"
-  },
-  "bookmarks_categoryReordered": {
-    "message": "Kategoriordning uppdaterad"
-  },
-  "bookmarks_deleteCategory": {
-    "message": "Ta bort kategori"
-  },
-  "bookmarks_deleteCategoryTitle": {
-    "message": "Ta bort kategori?"
-  },
-  "bookmarks_deleteCategoryMessage": {
-    "message": "Bokmärken i den här kategorin flyttas till mapproten."
-  },
-  "bookmarks_renameCategory": {
-    "message": "Byt namn på kategori"
-  },
-  "bookmarks_moveCategoryUp": {
-    "message": "Flytta kategori uppåt"
-  },
-  "bookmarks_moveCategoryDown": {
-    "message": "Flytta kategorin nedåt"
-  }
+   "actionTitle": {
+      "message": "Poe Trade Plus"
+   },
+   "appDesc": {
+      "message": "Förbättrar Path of Exile-handelswebbplatsen med bokmärken, historik och resultatverktyg."
+   },
+   "appName": {
+      "message": "Poe Trade Plus"
+   },
+   "bookmarks_addCategory": {
+      "message": "Lägg till kategori"
+   },
+   "bookmarks_archiveBookmark": {
+      "message": "Arkivbokmärke"
+   },
+   "bookmarks_archiveCompleted": {
+      "message": "Arkivera genomförda sökningar"
+   },
+   "bookmarks_archiveFolder": {
+      "message": "Arkivera hela mappen"
+   },
+   "bookmarks_archived": {
+      "message": "Arkiverad"
+   },
+   "bookmarks_ascendancies": {
+      "message": "Ascendanser"
+   },
+   "bookmarks_bookmarkArchived": {
+      "message": "Bokmärket arkiverat"
+   },
+   "bookmarks_bookmarkDeleted": {
+      "message": "Bokmärket har tagits bort"
+   },
+   "bookmarks_bookmarkDuplicated": {
+      "message": "Bokmärket duplicerat"
+   },
+   "bookmarks_bookmarkLocationUnavailable": {
+      "message": "Aktuell handelsplats är inte tillgänglig"
+   },
+   "bookmarks_bookmarkMoved": {
+      "message": "Bokmärket har flyttats"
+   },
+   "bookmarks_bookmarkNamePlaceholder": {
+      "message": "Bokmärkes namn"
+   },
+   "bookmarks_bookmarkNameRequired": {
+      "message": "Bokmärkesnamn krävs."
+   },
+   "bookmarks_bookmarkRenamed": {
+      "message": "Bokmärket har bytt namn"
+   },
+   "bookmarks_bookmarkRestored": {
+      "message": "Bokmärket återställt"
+   },
+   "bookmarks_bookmarkSaved": {
+      "message": "Lade till \"{title}\" i mappen"
+   },
+   "bookmarks_bookmarkUpdated": {
+      "message": "Bokmärket har uppdaterats"
+   },
+   "bookmarks_cancel": {
+      "message": "Avboka"
+   },
+   "bookmarks_categoryCreated": {
+      "message": "Kategori skapad"
+   },
+   "bookmarks_categoryDeleted": {
+      "message": "Kategori raderad"
+   },
+   "bookmarks_categoryNamePlaceholder": {
+      "message": "Kategorinamn"
+   },
+   "bookmarks_categoryNameRequired": {
+      "message": "Kategorinamn krävs."
+   },
+   "bookmarks_categoryRenamed": {
+      "message": "Kategori bytt namn"
+   },
+   "bookmarks_categoryReordered": {
+      "message": "Kategoriordning uppdaterad"
+   },
+   "bookmarks_chooseIcon": {
+      "message": "Välj en mappikon"
+   },
+   "bookmarks_collapse": {
+      "message": "Kollapsa"
+   },
+   "bookmarks_confirmDelete": {
+      "message": "Radera"
+   },
+   "bookmarks_copyBookmarkUrl": {
+      "message": "Kopiera URL"
+   },
+   "bookmarks_currencies": {
+      "message": "Valutor"
+   },
+   "bookmarks_deleteBookmark": {
+      "message": "Ta bort bokmärke"
+   },
+   "bookmarks_deleteBookmarkMessage": {
+      "message": "Detta raderar den sparade sökningen permanent."
+   },
+   "bookmarks_deleteBookmarkTitle": {
+      "message": "Ta bort bokmärke?"
+   },
+   "bookmarks_deleteCategory": {
+      "message": "Ta bort kategori"
+   },
+   "bookmarks_deleteCategoryMessage": {
+      "message": "Bokmärken i den här kategorin flyttas till mapproten."
+   },
+   "bookmarks_deleteCategoryTitle": {
+      "message": "Ta bort kategori?"
+   },
+   "bookmarks_deleteFolder": {
+      "message": "Ta bort mapp"
+   },
+   "bookmarks_deleteFolderMessage": {
+      "message": "Detta tar permanent bort mappen och dess sparade sökningar."
+   },
+   "bookmarks_deleteFolderTitle": {
+      "message": "Ta bort mapp?"
+   },
+   "bookmarks_duplicateBookmark": {
+      "message": "Duplicera bokmärke"
+   },
+   "bookmarks_duplicateFolder": {
+      "message": "Dubblettmapp"
+   },
+   "bookmarks_emptyDescription": {
+      "message": "Spara dina mest använda handelssökningar i mappar så att du snabbt kan öppna dem igen senare."
+   },
+   "bookmarks_emptyEyebrow": {
+      "message": "Bokmärken"
+   },
+   "bookmarks_emptyTitle": {
+      "message": "Skapa din första mapp"
+   },
+   "bookmarks_expand": {
+      "message": "Expandera"
+   },
+   "bookmarks_exportFolder": {
+      "message": "Exportera mapp"
+   },
+   "bookmarks_folderCreated": {
+      "message": "Mapp skapad"
+   },
+   "bookmarks_folderDeleted": {
+      "message": "Mapp raderad"
+   },
+   "bookmarks_folderMoved": {
+      "message": "Mappordning uppdaterad"
+   },
+   "bookmarks_folderNamePlaceholder": {
+      "message": "Mappnamn"
+   },
+   "bookmarks_folderNameRequired": {
+      "message": "Mappnamn krävs."
+   },
+   "bookmarks_folderRenamed": {
+      "message": "Mappen har bytt namn"
+   },
+   "bookmarks_loading": {
+      "message": "Belastning…"
+   },
+   "bookmarks_markBookmarkComplete": {
+      "message": "Markera som komplett"
+   },
+   "bookmarks_markBookmarkPending": {
+      "message": "Markera som väntande"
+   },
+   "bookmarks_moreActions": {
+      "message": "Fler åtgärder"
+   },
+   "bookmarks_moveBookmark": {
+      "message": "Flytta bokmärke"
+   },
+   "bookmarks_moveBookmarkDown": {
+      "message": "Flytta ner"
+   },
+   "bookmarks_moveBookmarkTo": {
+      "message": "Flytta till"
+   },
+   "bookmarks_moveBookmarkToRoot": {
+      "message": "mapprot"
+   },
+   "bookmarks_moveBookmarkUp": {
+      "message": "Flytta upp"
+   },
+   "bookmarks_moveCategoryDown": {
+      "message": "Flytta kategorin nedåt"
+   },
+   "bookmarks_moveCategoryUp": {
+      "message": "Flytta kategori uppåt"
+   },
+   "bookmarks_moveFolderDown": {
+      "message": "Flytta mappen nedåt"
+   },
+   "bookmarks_moveFolderUp": {
+      "message": "Flytta mappen uppåt"
+   },
+   "bookmarks_new": {
+      "message": "Ny"
+   },
+   "bookmarks_newFolderTitle": {
+      "message": "Ny mapp"
+   },
+   "bookmarks_noBookmarks": {
+      "message": "Inga bokmärken i den här mappen."
+   },
+   "bookmarks_noFolders": {
+      "message": "Inga mappar ännu."
+   },
+   "bookmarks_noIcon": {
+      "message": "Ingen ikon"
+   },
+   "bookmarks_openAllFailed": {
+      "message": "Det gick inte att öppna alla sökningar ({opened}/{count})."
+   },
+   "bookmarks_openAllNoBookmarks": {
+      "message": "Inga aktiva sökningar att öppna."
+   },
+   "bookmarks_openAllOpenedTabs": {
+      "message": "Öppnade {count} sökningar på bakgrundsflikar."
+   },
+   "bookmarks_openBookmark": {
+      "message": "Öppna denna sökning"
+   },
+   "bookmarks_openBookmarkLive": {
+      "message": "Öppna livesökning"
+   },
+   "bookmarks_openBookmarkNewTab": {
+      "message": "Öppna i ny flik"
+   },
+   "bookmarks_renameBookmark": {
+      "message": "Byt namn på bokmärke"
+   },
+   "bookmarks_renameCategory": {
+      "message": "Byt namn på kategori"
+   },
+   "bookmarks_renameFolder": {
+      "message": "Byt namn på mapp"
+   },
+   "bookmarks_reorderBookmark": {
+      "message": "Ändra ordning på bokmärke"
+   },
+   "bookmarks_restoreArchivedBookmarks": {
+      "message": "Återställ arkiverade sökningar"
+   },
+   "bookmarks_restoreBookmark": {
+      "message": "Återställ bokmärke"
+   },
+   "bookmarks_restoreFolder": {
+      "message": "Återställ mapp"
+   },
+   "bookmarks_saveBookmark": {
+      "message": "Spara bokmärke"
+   },
+   "bookmarks_saveCategory": {
+      "message": "Spara kategori"
+   },
+   "bookmarks_saveCurrentSearch": {
+      "message": "Spara aktuell sökning"
+   },
+   "bookmarks_saveCurrentSearchFailed": {
+      "message": "Det gick inte att spara sökningen"
+   },
+   "bookmarks_saveCurrentSearchFallbackTitle": {
+      "message": "Handel"
+   },
+   "bookmarks_saveCurrentSearchNotOnTradePage": {
+      "message": "Inte på en handelssida."
+   },
+   "bookmarks_saveCurrentSearchPending": {
+      "message": "Sparande…"
+   },
+   "bookmarks_saveCurrentSearchSelectFolder": {
+      "message": "Välj en mapp för att spara den aktuella sökningen."
+   },
+   "bookmarks_saveFolder": {
+      "message": "Spara mapp"
+   },
+   "bookmarks_showActiveFolders": {
+      "message": "Visa aktiva mappar"
+   },
+   "bookmarks_showArchivedFolders": {
+      "message": "Visa arkiverade mappar"
+   },
+   "bookmarks_uncategorized": {
+      "message": "Okategoriserad"
+   },
+   "bookmarks_updateBookmark": {
+      "message": "Uppdatera till aktuell sökning"
+   },
+   "history_cancel": {
+      "message": "Avboka"
+   },
+   "history_clearAll": {
+      "message": "Rensa alla"
+   },
+   "history_clearConfirm": {
+      "message": "Rensa"
+   },
+   "history_clearConfirmMessage": {
+      "message": "Rensa alla sparade sökningar?"
+   },
+   "history_clearConfirmTitle": {
+      "message": "Rensa historik"
+   },
+   "history_empty": {
+      "message": "Ingen historia än."
+   },
+   "history_error": {
+      "message": "Det gick inte att ladda historiken."
+   },
+   "history_loading": {
+      "message": "Laddar historik..."
+   },
+   "history_older": {
+      "message": "Äldre"
+   },
+   "history_open": {
+      "message": "Öppna sökning"
+   },
+   "history_retry": {
+      "message": "Försöka igen"
+   },
+   "history_title": {
+      "message": "Historia"
+   },
+   "history_today": {
+      "message": "I dag"
+   },
+   "history_untitledSearch": {
+      "message": "Namnlös sökning"
+   },
+   "history_yesterday": {
+      "message": "I går"
+   },
+   "pinned_clear": {
+      "message": "Rensa alla"
+   },
+   "pinned_collapse": {
+      "message": "Kollapsa"
+   },
+   "pinned_empty": {
+      "message": "Inga fästa objekt än. Använd knappen Pin på handelsresultat."
+   },
+   "pinned_expand": {
+      "message": "Expandera"
+   },
+   "pinned_scrollTo": {
+      "message": "Bläddra till"
+   },
+   "pinned_sessionNote": {
+      "message": "Fästa objekt rensas när du startar en ny sökning eller laddar om sidan."
+   },
+   "pinned_title": {
+      "message": "Fäst"
+   },
+   "pinned_unpin": {
+      "message": "Lossa"
+   },
+   "search_tradeFallback": {
+      "message": "Söka"
+   }
 }

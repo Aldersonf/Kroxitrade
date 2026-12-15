@@ -1,1 +1,62 @@
-{"manifest_version":3,"name":"__MSG_appName__","description":"__MSG_appDesc__","version":"2.0.8","icons":{"16":"/icon-16.png","32":"/icon-32.png","48":"/icon-48.png","128":"/icon-128.png"},"default_locale":"en","version_name":"2.0.8+build.202609201818","action":{"default_title":"Poe Trade Plus","default_icon":{"16":"/icon-16.png","32":"/icon-32.png","48":"/icon-48.png","128":"/icon-128.png"},"default_popup":"popup.html"},"permissions":["storage","tabs","alarms","scripting"],"host_permissions":["https://*.pathofexile.com/*","https://pathofexile.com/*","https://*.pathofexile.tw/*","https://pathofexile.tw/*","https://*.pathofexile.com.tw/*","https://pathofexile.com.tw/*","https://poe.kakaogames.com/*","https://poe2.kakaogames.com/*","https://poe.ninja/*"],"background":{"service_worker":"background.js"},"content_scripts":[{"matches":["https://*.pathofexile.com.tw/trade*","https://*.pathofexile.com/trade*","https://*.pathofexile.tw/trade*","https://pathofexile.com.tw/trade*","https://pathofexile.com/trade*","https://pathofexile.tw/trade*","https://poe.kakaogames.com/trade*","https://poe2.kakaogames.com/trade*"],"run_at":"document_start","js":["content-scripts/chinese-trade-api-i18n.js","content-scripts/chinese-trade-query.js"],"world":"MAIN"},{"matches":["https://*.pathofexile.com.tw/trade*","https://*.pathofexile.com/trade*","https://*.pathofexile.tw/trade*","https://pathofexile.com.tw/trade*","https://pathofexile.com/trade*","https://pathofexile.tw/trade*","https://poe.kakaogames.com/trade*","https://poe2.kakaogames.com/trade*"],"run_at":"document_start","js":["content-scripts/chinese-trade-cache.js"]},{"matches":["https://*.pathofexile.com.tw/trade*","https://*.pathofexile.com/trade*","https://*.pathofexile.tw/trade*","https://pathofexile.com.tw/trade*","https://pathofexile.com/trade*","https://pathofexile.tw/trade*","https://poe.kakaogames.com/trade*","https://poe2.kakaogames.com/trade*"],"run_at":"document_end","js":["content-scripts/chinese-trade-results.js"]},{"matches":["https://*.pathofexile.com.tw/trade*","https://*.pathofexile.com/trade*","https://*.pathofexile.tw/trade*","https://pathofexile.com.tw/trade*","https://pathofexile.com/trade*","https://pathofexile.tw/trade*","https://poe.kakaogames.com/trade*","https://poe2.kakaogames.com/trade*"],"run_at":"document_idle","js":["content-scripts/chinese-trade-search.js","content-scripts/filter-bridge.js","content-scripts/trade-main.js"],"world":"MAIN"},{"matches":["https://*.pathofexile.com.tw/trade*","https://*.pathofexile.com/trade*","https://*.pathofexile.tw/trade*","https://pathofexile.com.tw/trade*","https://pathofexile.com/trade*","https://pathofexile.tw/trade*","https://poe.kakaogames.com/trade*","https://poe2.kakaogames.com/trade*"],"run_at":"document_idle","js":["content-scripts/chinese-trade-supplement.js","content-scripts/trade-start.js","content-scripts/trade-ui.js"]}],"web_accessible_resources":[{"resources":["content-scripts/trade-ui.css"],"use_dynamic_url":true,"matches":["https://*.pathofexile.com.tw/*","https://*.pathofexile.com/*","https://*.pathofexile.tw/*","https://pathofexile.com.tw/*","https://pathofexile.com/*","https://pathofexile.tw/*","https://poe.kakaogames.com/*","https://poe2.kakaogames.com/*"]}]}
+{
+   "action": {
+      "default_icon": {
+         "128": "/icon-128.png",
+         "16": "/icon-16.png",
+         "32": "/icon-32.png",
+         "48": "/icon-48.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "Poe Trade Plus"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content-scripts/chinese-trade-api-i18n.js", "content-scripts/chinese-trade-query.js", "content-scripts/official-result-metadata-bridge.js" ],
+      "matches": [ "https://*.pathofexile.com.tw/trade*", "https://*.pathofexile.com/trade*", "https://*.pathofexile.tw/trade*", "https://pathofexile.com.tw/trade*", "https://pathofexile.com/trade*", "https://pathofexile.tw/trade*", "https://poe.kakaogames.com/trade*", "https://poe2.kakaogames.com/trade*" ],
+      "run_at": "document_start",
+      "world": "MAIN"
+   }, {
+      "js": [ "content-scripts/chinese-trade-cache.js" ],
+      "matches": [ "https://*.pathofexile.com.tw/trade*", "https://*.pathofexile.com/trade*", "https://*.pathofexile.tw/trade*", "https://pathofexile.com.tw/trade*", "https://pathofexile.com/trade*", "https://pathofexile.tw/trade*", "https://poe.kakaogames.com/trade*", "https://poe2.kakaogames.com/trade*" ],
+      "run_at": "document_start"
+   }, {
+      "js": [ "content-scripts/chinese-trade-results.js" ],
+      "matches": [ "https://*.pathofexile.com.tw/trade*", "https://*.pathofexile.com/trade*", "https://*.pathofexile.tw/trade*", "https://pathofexile.com.tw/trade*", "https://pathofexile.com/trade*", "https://pathofexile.tw/trade*", "https://poe.kakaogames.com/trade*", "https://poe2.kakaogames.com/trade*" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "content-scripts/chinese-trade-search.js", "content-scripts/filter-bridge.js", "content-scripts/trade-main.js" ],
+      "matches": [ "https://*.pathofexile.com.tw/trade*", "https://*.pathofexile.com/trade*", "https://*.pathofexile.tw/trade*", "https://pathofexile.com.tw/trade*", "https://pathofexile.com/trade*", "https://pathofexile.tw/trade*", "https://poe.kakaogames.com/trade*", "https://poe2.kakaogames.com/trade*" ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+   }, {
+      "js": [ "content-scripts/chinese-trade-supplement.js", "content-scripts/trade-start.js", "content-scripts/trade-ui.js" ],
+      "matches": [ "https://*.pathofexile.com.tw/trade*", "https://*.pathofexile.com/trade*", "https://*.pathofexile.tw/trade*", "https://pathofexile.com.tw/trade*", "https://pathofexile.com/trade*", "https://pathofexile.tw/trade*", "https://poe.kakaogames.com/trade*", "https://poe2.kakaogames.com/trade*" ],
+      "run_at": "document_idle"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_appDesc__",
+   "host_permissions": [ "https://*.pathofexile.com/*", "https://pathofexile.com/*", "https://*.pathofexile.tw/*", "https://pathofexile.tw/*", "https://*.pathofexile.com.tw/*", "https://pathofexile.com.tw/*", "https://poe.kakaogames.com/*", "https://poe2.kakaogames.com/*", "https://poe.ninja/*" ],
+   "icons": {
+      "128": "/icon-128.png",
+      "16": "/icon-16.png",
+      "32": "/icon-32.png",
+      "48": "/icon-48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvCxYx0ZBnp24OPrX5hOK2+O3pmpFBvCm5tJVmHK+OOJRPSwrCd0WrVi5Jvtoevjp7AKaF95r+A/zTcVAuFYD1ScZ8Z6V2DmBJoJ2brzc84XVjmL/SXk/MMmq+js+aQz7mVYM3EbTwxweva3S1GUPw+GSjBpGsCfPsJH1a0ziGXq4UXj9tJC/adFramCeLHJJUqu/oMhXJeNBmr0f96hg/dnxEqdBZ8k+RrSir1QBNrmxsZKp1HFxNttXoaPnUQdPPl548zVE4WTBqnyh08p1RipHNRJuXm5Jinyi+741VhNIWkUhe4iLY3HlBOgBbkzXfH+yXKUS+PvtMPXPPvc+OwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "permissions": [ "storage", "tabs", "alarms", "scripting" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.1.4",
+   "version_name": "2.1.4+build.202612150034",
+   "web_accessible_resources": [ {
+      "matches": [ "https://*.pathofexile.com/*", "https://pathofexile.com/*", "https://*.pathofexile.tw/*", "https://pathofexile.tw/*", "https://*.pathofexile.com.tw/*", "https://pathofexile.com.tw/*", "https://poe.kakaogames.com/*", "https://poe2.kakaogames.com/*" ],
+      "resources": [ "data/tier-datasets/tier-index.json", "data/tier-datasets/poe1.json", "data/tier-datasets/poe2.json" ]
+   }, {
+      "matches": [ "https://*.pathofexile.com.tw/*", "https://*.pathofexile.com/*", "https://*.pathofexile.tw/*", "https://pathofexile.com.tw/*", "https://pathofexile.com/*", "https://pathofexile.tw/*", "https://poe.kakaogames.com/*", "https://poe2.kakaogames.com/*" ],
+      "resources": [ "content-scripts/trade-ui.css" ],
+      "use_dynamic_url": true
+   } ]
+}

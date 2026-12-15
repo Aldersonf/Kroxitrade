@@ -1,368 +1,368 @@
 {
-  "appName": {
-    "message": "Poe Trade Plus"
-  },
-  "appDesc": {
-    "message": "Erweitert die Handelsseite von Path of Exile um Lesezeichen, Verlaufs- und Ergebnistools."
-  },
-  "actionTitle": {
-    "message": "Poe Trade Plus"
-  },
-  "search_tradeFallback": {
-    "message": "Suchen"
-  },
-  "history_untitledSearch": {
-    "message": "Unbenannte Suche"
-  },
-  "history_title": {
-    "message": "Geschichte"
-  },
-  "history_clearAll": {
-    "message": "Alles löschen"
-  },
-  "history_empty": {
-    "message": "Noch keine Geschichte."
-  },
-  "history_loading": {
-    "message": "Verlauf wird geladen…"
-  },
-  "history_error": {
-    "message": "Der Verlauf konnte nicht geladen werden."
-  },
-  "history_today": {
-    "message": "Heute"
-  },
-  "history_yesterday": {
-    "message": "Gestern"
-  },
-  "history_older": {
-    "message": "Älter"
-  },
-  "history_clearConfirmTitle": {
-    "message": "Klare Geschichte"
-  },
-  "history_clearConfirmMessage": {
-    "message": "Alle gespeicherten Suchen löschen?"
-  },
-  "history_clearConfirm": {
-    "message": "Klar"
-  },
-  "history_cancel": {
-    "message": "Stornieren"
-  },
-  "history_open": {
-    "message": "Suche öffnen"
-  },
-  "history_retry": {
-    "message": "Wiederholen"
-  },
-  "pinned_title": {
-    "message": "Angepinnt"
-  },
-  "pinned_scrollTo": {
-    "message": "Scrollen Sie zu"
-  },
-  "pinned_unpin": {
-    "message": "Lösen"
-  },
-  "pinned_collapse": {
-    "message": "Zusammenbruch"
-  },
-  "pinned_expand": {
-    "message": "Expandieren"
-  },
-  "pinned_clear": {
-    "message": "Alles löschen"
-  },
-  "pinned_empty": {
-    "message": "Noch keine angepinnten Elemente. Verwenden Sie die Pin-Schaltfläche für Handelsergebnisse."
-  },
-  "pinned_sessionNote": {
-    "message": "Angeheftete Elemente werden gelöscht, wenn Sie eine neue Suche starten oder die Seite neu laden."
-  },
-  "bookmarks_new": {
-    "message": "Neu"
-  },
-  "bookmarks_newFolderTitle": {
-    "message": "Neuer Ordner"
-  },
-  "bookmarks_emptyEyebrow": {
-    "message": "Lesezeichen"
-  },
-  "bookmarks_emptyTitle": {
-    "message": "Erstellen Sie Ihren ersten Ordner"
-  },
-  "bookmarks_emptyDescription": {
-    "message": "Speichern Sie Ihre am häufigsten verwendeten Handelssuchen in Ordnern, damit Sie sie später schnell wieder öffnen können."
-  },
-  "bookmarks_folderNamePlaceholder": {
-    "message": "Ordnername"
-  },
-  "bookmarks_folderNameRequired": {
-    "message": "Ordnername ist erforderlich."
-  },
-  "bookmarks_cancel": {
-    "message": "Stornieren"
-  },
-  "bookmarks_saveFolder": {
-    "message": "Ordner speichern"
-  },
-  "bookmarks_chooseIcon": {
-    "message": "Wählen Sie ein Ordnersymbol"
-  },
-  "bookmarks_noIcon": {
-    "message": "Kein Symbol"
-  },
-  "bookmarks_currencies": {
-    "message": "Währungen"
-  },
-  "bookmarks_ascendancies": {
-    "message": "Aszendenzen"
-  },
-  "bookmarks_folderCreated": {
-    "message": "Ordner erstellt"
-  },
-  "bookmarks_folderRenamed": {
-    "message": "Ordner umbenannt"
-  },
-  "bookmarks_folderDeleted": {
-    "message": "Ordner gelöscht"
-  },
-  "bookmarks_renameFolder": {
-    "message": "Ordner umbenennen"
-  },
-  "bookmarks_deleteFolder": {
-    "message": "Ordner löschen"
-  },
-  "bookmarks_deleteFolderTitle": {
-    "message": "Ordner löschen?"
-  },
-  "bookmarks_deleteFolderMessage": {
-    "message": "Dadurch werden der Ordner und seine gespeicherten Suchen dauerhaft gelöscht."
-  },
-  "bookmarks_confirmDelete": {
-    "message": "Löschen"
-  },
-  "bookmarks_expand": {
-    "message": "Expandieren"
-  },
-  "bookmarks_exportFolder": {
-    "message": "Ordner exportieren"
-  },
-  "bookmarks_duplicateFolder": {
-    "message": "Doppelter Ordner"
-  },
-  "bookmarks_archiveCompleted": {
-    "message": "Abgeschlossene Suchen archivieren"
-  },
-  "bookmarks_archiveFolder": {
-    "message": "Gesamten Ordner archivieren"
-  },
-  "bookmarks_restoreFolder": {
-    "message": "Ordner wiederherstellen"
-  },
-  "bookmarks_restoreArchivedBookmarks": {
-    "message": "Archivierte Suchen wiederherstellen"
-  },
-  "bookmarks_collapse": {
-    "message": "Zusammenbruch"
-  },
-  "bookmarks_archived": {
-    "message": "Archiviert"
-  },
-  "bookmarks_showArchivedFolders": {
-    "message": "Archivierte Ordner anzeigen"
-  },
-  "bookmarks_showActiveFolders": {
-    "message": "Aktive Ordner anzeigen"
-  },
-  "bookmarks_moveFolderUp": {
-    "message": "Ordner nach oben verschieben"
-  },
-  "bookmarks_moveFolderDown": {
-    "message": "Ordner nach unten verschieben"
-  },
-  "bookmarks_folderMoved": {
-    "message": "Ordnerreihenfolge aktualisiert"
-  },
-  "bookmarks_loading": {
-    "message": "Laden…"
-  },
-  "bookmarks_noFolders": {
-    "message": "Noch keine Ordner."
-  },
-  "bookmarks_noBookmarks": {
-    "message": "In diesem Ordner befinden sich keine Lesezeichen."
-  },
-  "bookmarks_bookmarkNamePlaceholder": {
-    "message": "Lesezeichenname"
-  },
-  "bookmarks_bookmarkNameRequired": {
-    "message": "Der Name des Lesezeichens ist erforderlich."
-  },
-  "bookmarks_renameBookmark": {
-    "message": "Lesezeichen umbenennen"
-  },
-  "bookmarks_saveBookmark": {
-    "message": "Lesezeichen speichern"
-  },
-  "bookmarks_bookmarkSaved": {
-    "message": "„{title}“ zum Ordner hinzugefügt"
-  },
-  "bookmarks_saveCurrentSearch": {
-    "message": "Aktuelle Suche speichern"
-  },
-  "bookmarks_saveCurrentSearchPending": {
-    "message": "Sparen…"
-  },
-  "bookmarks_saveCurrentSearchNotOnTradePage": {
-    "message": "Nicht auf einer Handelsseite."
-  },
-  "bookmarks_saveCurrentSearchSelectFolder": {
-    "message": "Wählen Sie einen Ordner aus, um die aktuelle Suche zu speichern."
-  },
-  "bookmarks_saveCurrentSearchFallbackTitle": {
-    "message": "Handel"
-  },
-  "bookmarks_saveCurrentSearchFailed": {
-    "message": "Die Suche konnte nicht gespeichert werden"
-  },
-  "bookmarks_bookmarkRenamed": {
-    "message": "Lesezeichen umbenannt"
-  },
-  "bookmarks_deleteBookmark": {
-    "message": "Lesezeichen löschen"
-  },
-  "bookmarks_deleteBookmarkTitle": {
-    "message": "Lesezeichen löschen?"
-  },
-  "bookmarks_deleteBookmarkMessage": {
-    "message": "Dadurch wird die gespeicherte Suche dauerhaft gelöscht."
-  },
-  "bookmarks_bookmarkDeleted": {
-    "message": "Lesezeichen gelöscht"
-  },
-  "bookmarks_duplicateBookmark": {
-    "message": "Doppeltes Lesezeichen"
-  },
-  "bookmarks_bookmarkDuplicated": {
-    "message": "Lesezeichen dupliziert"
-  },
-  "bookmarks_bookmarkMoved": {
-    "message": "Lesezeichen verschoben"
-  },
-  "bookmarks_reorderBookmark": {
-    "message": "Lesezeichen neu anordnen"
-  },
-  "bookmarks_moveBookmark": {
-    "message": "Lesezeichen verschieben"
-  },
-  "bookmarks_moveBookmarkTo": {
-    "message": "Bewegen Sie sich nach"
-  },
-  "bookmarks_moveBookmarkToRoot": {
-    "message": "Ordnerstammverzeichnis"
-  },
-  "bookmarks_moveBookmarkUp": {
-    "message": "Bewegen Sie sich nach oben"
-  },
-  "bookmarks_moveBookmarkDown": {
-    "message": "Bewegen Sie sich nach unten"
-  },
-  "bookmarks_archiveBookmark": {
-    "message": "Archiv-Lesezeichen"
-  },
-  "bookmarks_restoreBookmark": {
-    "message": "Lesezeichen wiederherstellen"
-  },
-  "bookmarks_bookmarkArchived": {
-    "message": "Lesezeichen archiviert"
-  },
-  "bookmarks_bookmarkRestored": {
-    "message": "Lesezeichen wiederhergestellt"
-  },
-  "bookmarks_updateBookmark": {
-    "message": "Auf aktuelle Suche aktualisieren"
-  },
-  "bookmarks_bookmarkLocationUnavailable": {
-    "message": "Der aktuelle Handelsstandort ist nicht verfügbar"
-  },
-  "bookmarks_bookmarkUpdated": {
-    "message": "Lesezeichen aktualisiert"
-  },
-  "bookmarks_moreActions": {
-    "message": "Weitere Aktionen"
-  },
-  "bookmarks_openBookmark": {
-    "message": "Öffnen Sie diese Suche"
-  },
-  "bookmarks_copyBookmarkUrl": {
-    "message": "URL kopieren"
-  },
-  "bookmarks_openBookmarkNewTab": {
-    "message": "In neuem Tab öffnen"
-  },
-  "bookmarks_openBookmarkLive": {
-    "message": "Live-Suche öffnen"
-  },
-  "bookmarks_openAllNoBookmarks": {
-    "message": "Keine aktiven Suchen zum Öffnen."
-  },
-  "bookmarks_openAllOpenedTabs": {
-    "message": "{count} Suchanfragen in Hintergrund-Tabs geöffnet."
-  },
-  "bookmarks_openAllFailed": {
-    "message": "Es konnten nicht alle Suchanfragen geöffnet werden ({opened}/{count})."
-  },
-  "bookmarks_markBookmarkComplete": {
-    "message": "Als abgeschlossen markieren"
-  },
-  "bookmarks_markBookmarkPending": {
-    "message": "Als ausstehend markieren"
-  },
-  "bookmarks_addCategory": {
-    "message": "Kategorie hinzufügen"
-  },
-  "bookmarks_uncategorized": {
-    "message": "Nicht kategorisiert"
-  },
-  "bookmarks_categoryNamePlaceholder": {
-    "message": "Kategoriename"
-  },
-  "bookmarks_categoryNameRequired": {
-    "message": "Kategoriename ist erforderlich."
-  },
-  "bookmarks_saveCategory": {
-    "message": "Kategorie speichern"
-  },
-  "bookmarks_categoryCreated": {
-    "message": "Kategorie erstellt"
-  },
-  "bookmarks_categoryRenamed": {
-    "message": "Kategorie umbenannt"
-  },
-  "bookmarks_categoryDeleted": {
-    "message": "Kategorie gelöscht"
-  },
-  "bookmarks_categoryReordered": {
-    "message": "Kategoriereihenfolge aktualisiert"
-  },
-  "bookmarks_deleteCategory": {
-    "message": "Kategorie löschen"
-  },
-  "bookmarks_deleteCategoryTitle": {
-    "message": "Kategorie löschen?"
-  },
-  "bookmarks_deleteCategoryMessage": {
-    "message": "Lesezeichen in dieser Kategorie werden in das Stammverzeichnis des Ordners verschoben."
-  },
-  "bookmarks_renameCategory": {
-    "message": "Kategorie umbenennen"
-  },
-  "bookmarks_moveCategoryUp": {
-    "message": "Kategorie nach oben verschieben"
-  },
-  "bookmarks_moveCategoryDown": {
-    "message": "Kategorie nach unten verschieben"
-  }
+   "actionTitle": {
+      "message": "Poe Trade Plus"
+   },
+   "appDesc": {
+      "message": "Erweitert die Handelsseite von Path of Exile um Lesezeichen, Verlaufs- und Ergebnistools."
+   },
+   "appName": {
+      "message": "Poe Trade Plus"
+   },
+   "bookmarks_addCategory": {
+      "message": "Kategorie hinzufügen"
+   },
+   "bookmarks_archiveBookmark": {
+      "message": "Archiv-Lesezeichen"
+   },
+   "bookmarks_archiveCompleted": {
+      "message": "Abgeschlossene Suchen archivieren"
+   },
+   "bookmarks_archiveFolder": {
+      "message": "Gesamten Ordner archivieren"
+   },
+   "bookmarks_archived": {
+      "message": "Archiviert"
+   },
+   "bookmarks_ascendancies": {
+      "message": "Aszendenzen"
+   },
+   "bookmarks_bookmarkArchived": {
+      "message": "Lesezeichen archiviert"
+   },
+   "bookmarks_bookmarkDeleted": {
+      "message": "Lesezeichen gelöscht"
+   },
+   "bookmarks_bookmarkDuplicated": {
+      "message": "Lesezeichen dupliziert"
+   },
+   "bookmarks_bookmarkLocationUnavailable": {
+      "message": "Der aktuelle Handelsstandort ist nicht verfügbar"
+   },
+   "bookmarks_bookmarkMoved": {
+      "message": "Lesezeichen verschoben"
+   },
+   "bookmarks_bookmarkNamePlaceholder": {
+      "message": "Lesezeichenname"
+   },
+   "bookmarks_bookmarkNameRequired": {
+      "message": "Der Name des Lesezeichens ist erforderlich."
+   },
+   "bookmarks_bookmarkRenamed": {
+      "message": "Lesezeichen umbenannt"
+   },
+   "bookmarks_bookmarkRestored": {
+      "message": "Lesezeichen wiederhergestellt"
+   },
+   "bookmarks_bookmarkSaved": {
+      "message": "„{title}“ zum Ordner hinzugefügt"
+   },
+   "bookmarks_bookmarkUpdated": {
+      "message": "Lesezeichen aktualisiert"
+   },
+   "bookmarks_cancel": {
+      "message": "Stornieren"
+   },
+   "bookmarks_categoryCreated": {
+      "message": "Kategorie erstellt"
+   },
+   "bookmarks_categoryDeleted": {
+      "message": "Kategorie gelöscht"
+   },
+   "bookmarks_categoryNamePlaceholder": {
+      "message": "Kategoriename"
+   },
+   "bookmarks_categoryNameRequired": {
+      "message": "Kategoriename ist erforderlich."
+   },
+   "bookmarks_categoryRenamed": {
+      "message": "Kategorie umbenannt"
+   },
+   "bookmarks_categoryReordered": {
+      "message": "Kategoriereihenfolge aktualisiert"
+   },
+   "bookmarks_chooseIcon": {
+      "message": "Wählen Sie ein Ordnersymbol"
+   },
+   "bookmarks_collapse": {
+      "message": "Zusammenbruch"
+   },
+   "bookmarks_confirmDelete": {
+      "message": "Löschen"
+   },
+   "bookmarks_copyBookmarkUrl": {
+      "message": "URL kopieren"
+   },
+   "bookmarks_currencies": {
+      "message": "Währungen"
+   },
+   "bookmarks_deleteBookmark": {
+      "message": "Lesezeichen löschen"
+   },
+   "bookmarks_deleteBookmarkMessage": {
+      "message": "Dadurch wird die gespeicherte Suche dauerhaft gelöscht."
+   },
+   "bookmarks_deleteBookmarkTitle": {
+      "message": "Lesezeichen löschen?"
+   },
+   "bookmarks_deleteCategory": {
+      "message": "Kategorie löschen"
+   },
+   "bookmarks_deleteCategoryMessage": {
+      "message": "Lesezeichen in dieser Kategorie werden in das Stammverzeichnis des Ordners verschoben."
+   },
+   "bookmarks_deleteCategoryTitle": {
+      "message": "Kategorie löschen?"
+   },
+   "bookmarks_deleteFolder": {
+      "message": "Ordner löschen"
+   },
+   "bookmarks_deleteFolderMessage": {
+      "message": "Dadurch werden der Ordner und seine gespeicherten Suchen dauerhaft gelöscht."
+   },
+   "bookmarks_deleteFolderTitle": {
+      "message": "Ordner löschen?"
+   },
+   "bookmarks_duplicateBookmark": {
+      "message": "Doppeltes Lesezeichen"
+   },
+   "bookmarks_duplicateFolder": {
+      "message": "Doppelter Ordner"
+   },
+   "bookmarks_emptyDescription": {
+      "message": "Speichern Sie Ihre am häufigsten verwendeten Handelssuchen in Ordnern, damit Sie sie später schnell wieder öffnen können."
+   },
+   "bookmarks_emptyEyebrow": {
+      "message": "Lesezeichen"
+   },
+   "bookmarks_emptyTitle": {
+      "message": "Erstellen Sie Ihren ersten Ordner"
+   },
+   "bookmarks_expand": {
+      "message": "Expandieren"
+   },
+   "bookmarks_exportFolder": {
+      "message": "Ordner exportieren"
+   },
+   "bookmarks_folderCreated": {
+      "message": "Ordner erstellt"
+   },
+   "bookmarks_folderDeleted": {
+      "message": "Ordner gelöscht"
+   },
+   "bookmarks_folderMoved": {
+      "message": "Ordnerreihenfolge aktualisiert"
+   },
+   "bookmarks_folderNamePlaceholder": {
+      "message": "Ordnername"
+   },
+   "bookmarks_folderNameRequired": {
+      "message": "Ordnername ist erforderlich."
+   },
+   "bookmarks_folderRenamed": {
+      "message": "Ordner umbenannt"
+   },
+   "bookmarks_loading": {
+      "message": "Laden…"
+   },
+   "bookmarks_markBookmarkComplete": {
+      "message": "Als abgeschlossen markieren"
+   },
+   "bookmarks_markBookmarkPending": {
+      "message": "Als ausstehend markieren"
+   },
+   "bookmarks_moreActions": {
+      "message": "Weitere Aktionen"
+   },
+   "bookmarks_moveBookmark": {
+      "message": "Lesezeichen verschieben"
+   },
+   "bookmarks_moveBookmarkDown": {
+      "message": "Bewegen Sie sich nach unten"
+   },
+   "bookmarks_moveBookmarkTo": {
+      "message": "Bewegen Sie sich nach"
+   },
+   "bookmarks_moveBookmarkToRoot": {
+      "message": "Ordnerstammverzeichnis"
+   },
+   "bookmarks_moveBookmarkUp": {
+      "message": "Bewegen Sie sich nach oben"
+   },
+   "bookmarks_moveCategoryDown": {
+      "message": "Kategorie nach unten verschieben"
+   },
+   "bookmarks_moveCategoryUp": {
+      "message": "Kategorie nach oben verschieben"
+   },
+   "bookmarks_moveFolderDown": {
+      "message": "Ordner nach unten verschieben"
+   },
+   "bookmarks_moveFolderUp": {
+      "message": "Ordner nach oben verschieben"
+   },
+   "bookmarks_new": {
+      "message": "Neu"
+   },
+   "bookmarks_newFolderTitle": {
+      "message": "Neuer Ordner"
+   },
+   "bookmarks_noBookmarks": {
+      "message": "In diesem Ordner befinden sich keine Lesezeichen."
+   },
+   "bookmarks_noFolders": {
+      "message": "Noch keine Ordner."
+   },
+   "bookmarks_noIcon": {
+      "message": "Kein Symbol"
+   },
+   "bookmarks_openAllFailed": {
+      "message": "Es konnten nicht alle Suchanfragen geöffnet werden ({opened}/{count})."
+   },
+   "bookmarks_openAllNoBookmarks": {
+      "message": "Keine aktiven Suchen zum Öffnen."
+   },
+   "bookmarks_openAllOpenedTabs": {
+      "message": "{count} Suchanfragen in Hintergrund-Tabs geöffnet."
+   },
+   "bookmarks_openBookmark": {
+      "message": "Öffnen Sie diese Suche"
+   },
+   "bookmarks_openBookmarkLive": {
+      "message": "Live-Suche öffnen"
+   },
+   "bookmarks_openBookmarkNewTab": {
+      "message": "In neuem Tab öffnen"
+   },
+   "bookmarks_renameBookmark": {
+      "message": "Lesezeichen umbenennen"
+   },
+   "bookmarks_renameCategory": {
+      "message": "Kategorie umbenennen"
+   },
+   "bookmarks_renameFolder": {
+      "message": "Ordner umbenennen"
+   },
+   "bookmarks_reorderBookmark": {
+      "message": "Lesezeichen neu anordnen"
+   },
+   "bookmarks_restoreArchivedBookmarks": {
+      "message": "Archivierte Suchen wiederherstellen"
+   },
+   "bookmarks_restoreBookmark": {
+      "message": "Lesezeichen wiederherstellen"
+   },
+   "bookmarks_restoreFolder": {
+      "message": "Ordner wiederherstellen"
+   },
+   "bookmarks_saveBookmark": {
+      "message": "Lesezeichen speichern"
+   },
+   "bookmarks_saveCategory": {
+      "message": "Kategorie speichern"
+   },
+   "bookmarks_saveCurrentSearch": {
+      "message": "Aktuelle Suche speichern"
+   },
+   "bookmarks_saveCurrentSearchFailed": {
+      "message": "Die Suche konnte nicht gespeichert werden"
+   },
+   "bookmarks_saveCurrentSearchFallbackTitle": {
+      "message": "Handel"
+   },
+   "bookmarks_saveCurrentSearchNotOnTradePage": {
+      "message": "Nicht auf einer Handelsseite."
+   },
+   "bookmarks_saveCurrentSearchPending": {
+      "message": "Sparen…"
+   },
+   "bookmarks_saveCurrentSearchSelectFolder": {
+      "message": "Wählen Sie einen Ordner aus, um die aktuelle Suche zu speichern."
+   },
+   "bookmarks_saveFolder": {
+      "message": "Ordner speichern"
+   },
+   "bookmarks_showActiveFolders": {
+      "message": "Aktive Ordner anzeigen"
+   },
+   "bookmarks_showArchivedFolders": {
+      "message": "Archivierte Ordner anzeigen"
+   },
+   "bookmarks_uncategorized": {
+      "message": "Nicht kategorisiert"
+   },
+   "bookmarks_updateBookmark": {
+      "message": "Auf aktuelle Suche aktualisieren"
+   },
+   "history_cancel": {
+      "message": "Stornieren"
+   },
+   "history_clearAll": {
+      "message": "Alles löschen"
+   },
+   "history_clearConfirm": {
+      "message": "Klar"
+   },
+   "history_clearConfirmMessage": {
+      "message": "Alle gespeicherten Suchen löschen?"
+   },
+   "history_clearConfirmTitle": {
+      "message": "Klare Geschichte"
+   },
+   "history_empty": {
+      "message": "Noch keine Geschichte."
+   },
+   "history_error": {
+      "message": "Der Verlauf konnte nicht geladen werden."
+   },
+   "history_loading": {
+      "message": "Verlauf wird geladen…"
+   },
+   "history_older": {
+      "message": "Älter"
+   },
+   "history_open": {
+      "message": "Suche öffnen"
+   },
+   "history_retry": {
+      "message": "Wiederholen"
+   },
+   "history_title": {
+      "message": "Geschichte"
+   },
+   "history_today": {
+      "message": "Heute"
+   },
+   "history_untitledSearch": {
+      "message": "Unbenannte Suche"
+   },
+   "history_yesterday": {
+      "message": "Gestern"
+   },
+   "pinned_clear": {
+      "message": "Alles löschen"
+   },
+   "pinned_collapse": {
+      "message": "Zusammenbruch"
+   },
+   "pinned_empty": {
+      "message": "Noch keine angepinnten Elemente. Verwenden Sie die Pin-Schaltfläche für Handelsergebnisse."
+   },
+   "pinned_expand": {
+      "message": "Expandieren"
+   },
+   "pinned_scrollTo": {
+      "message": "Scrollen Sie zu"
+   },
+   "pinned_sessionNote": {
+      "message": "Angeheftete Elemente werden gelöscht, wenn Sie eine neue Suche starten oder die Seite neu laden."
+   },
+   "pinned_title": {
+      "message": "Angepinnt"
+   },
+   "pinned_unpin": {
+      "message": "Lösen"
+   },
+   "search_tradeFallback": {
+      "message": "Suchen"
+   }
 }

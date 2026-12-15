@@ -1,368 +1,368 @@
 {
-  "appName": {
-    "message": "Poe Trade Plus"
-  },
-  "appDesc": {
-    "message": "Enhances the Path of Exile trade site with bookmarks, history and result tools."
-  },
-  "actionTitle": {
-    "message": "Poe Trade Plus"
-  },
-  "search_tradeFallback": {
-    "message": "Search"
-  },
-  "history_untitledSearch": {
-    "message": "Untitled search"
-  },
-  "history_title": {
-    "message": "History"
-  },
-  "history_clearAll": {
-    "message": "Clear all"
-  },
-  "history_empty": {
-    "message": "No history yet."
-  },
-  "history_loading": {
-    "message": "Loading history…"
-  },
-  "history_error": {
-    "message": "Could not load history."
-  },
-  "history_today": {
-    "message": "Today"
-  },
-  "history_yesterday": {
-    "message": "Yesterday"
-  },
-  "history_older": {
-    "message": "Older"
-  },
-  "history_clearConfirmTitle": {
-    "message": "Clear history"
-  },
-  "history_clearConfirmMessage": {
-    "message": "Clear all saved searches?"
-  },
-  "history_clearConfirm": {
-    "message": "Clear"
-  },
-  "history_cancel": {
-    "message": "Cancel"
-  },
-  "history_open": {
-    "message": "Open search"
-  },
-  "history_retry": {
-    "message": "Retry"
-  },
-  "pinned_title": {
-    "message": "Pinned"
-  },
-  "pinned_scrollTo": {
-    "message": "Scroll to"
-  },
-  "pinned_unpin": {
-    "message": "Unpin"
-  },
-  "pinned_collapse": {
-    "message": "Collapse"
-  },
-  "pinned_expand": {
-    "message": "Expand"
-  },
-  "pinned_clear": {
-    "message": "Clear all"
-  },
-  "pinned_empty": {
-    "message": "No pinned items yet. Use the Pin button on trade results."
-  },
-  "pinned_sessionNote": {
-    "message": "Pinned items are cleared when you start a new search or reload the page."
-  },
-  "bookmarks_new": {
-    "message": "New"
-  },
-  "bookmarks_newFolderTitle": {
-    "message": "New Folder"
-  },
-  "bookmarks_emptyEyebrow": {
-    "message": "Bookmarks"
-  },
-  "bookmarks_emptyTitle": {
-    "message": "Create your first folder"
-  },
-  "bookmarks_emptyDescription": {
-    "message": "Save your most-used trade searches in folders so you can reopen them quickly later."
-  },
-  "bookmarks_folderNamePlaceholder": {
-    "message": "Folder name"
-  },
-  "bookmarks_folderNameRequired": {
-    "message": "Folder name is required."
-  },
-  "bookmarks_cancel": {
-    "message": "Cancel"
-  },
-  "bookmarks_saveFolder": {
-    "message": "Save folder"
-  },
-  "bookmarks_chooseIcon": {
-    "message": "Choose a folder icon"
-  },
-  "bookmarks_noIcon": {
-    "message": "No icon"
-  },
-  "bookmarks_currencies": {
-    "message": "Currencies"
-  },
-  "bookmarks_ascendancies": {
-    "message": "Ascendancies"
-  },
-  "bookmarks_folderCreated": {
-    "message": "Folder created"
-  },
-  "bookmarks_folderRenamed": {
-    "message": "Folder renamed"
-  },
-  "bookmarks_folderDeleted": {
-    "message": "Folder deleted"
-  },
-  "bookmarks_renameFolder": {
-    "message": "Rename folder"
-  },
-  "bookmarks_deleteFolder": {
-    "message": "Delete folder"
-  },
-  "bookmarks_deleteFolderTitle": {
-    "message": "Delete folder?"
-  },
-  "bookmarks_deleteFolderMessage": {
-    "message": "This permanently deletes the folder and its saved searches."
-  },
-  "bookmarks_confirmDelete": {
-    "message": "Delete"
-  },
-  "bookmarks_expand": {
-    "message": "Expand"
-  },
-  "bookmarks_exportFolder": {
-    "message": "Export folder"
-  },
-  "bookmarks_duplicateFolder": {
-    "message": "Duplicate folder"
-  },
-  "bookmarks_archiveCompleted": {
-    "message": "Archive completed searches"
-  },
-  "bookmarks_archiveFolder": {
-    "message": "Archive entire folder"
-  },
-  "bookmarks_restoreFolder": {
-    "message": "Restore folder"
-  },
-  "bookmarks_restoreArchivedBookmarks": {
-    "message": "Restore archived searches"
-  },
-  "bookmarks_collapse": {
-    "message": "Collapse"
-  },
-  "bookmarks_archived": {
-    "message": "Archived"
-  },
-  "bookmarks_showArchivedFolders": {
-    "message": "Show archived folders"
-  },
-  "bookmarks_showActiveFolders": {
-    "message": "Show active folders"
-  },
-  "bookmarks_moveFolderUp": {
-    "message": "Move folder up"
-  },
-  "bookmarks_moveFolderDown": {
-    "message": "Move folder down"
-  },
-  "bookmarks_folderMoved": {
-    "message": "Folder order updated"
-  },
-  "bookmarks_loading": {
-    "message": "Loading…"
-  },
-  "bookmarks_noFolders": {
-    "message": "No folders yet."
-  },
-  "bookmarks_noBookmarks": {
-    "message": "No bookmarks in this folder."
-  },
-  "bookmarks_bookmarkNamePlaceholder": {
-    "message": "Bookmark name"
-  },
-  "bookmarks_bookmarkNameRequired": {
-    "message": "Bookmark name is required."
-  },
-  "bookmarks_renameBookmark": {
-    "message": "Rename bookmark"
-  },
-  "bookmarks_saveBookmark": {
-    "message": "Save bookmark"
-  },
-  "bookmarks_bookmarkSaved": {
-    "message": "Added \"{title}\" to folder"
-  },
-  "bookmarks_saveCurrentSearch": {
-    "message": "Save current search"
-  },
-  "bookmarks_saveCurrentSearchPending": {
-    "message": "Saving…"
-  },
-  "bookmarks_saveCurrentSearchNotOnTradePage": {
-    "message": "Not on a trade page."
-  },
-  "bookmarks_saveCurrentSearchSelectFolder": {
-    "message": "Select a folder to save the current search."
-  },
-  "bookmarks_saveCurrentSearchFallbackTitle": {
-    "message": "Trade"
-  },
-  "bookmarks_saveCurrentSearchFailed": {
-    "message": "Failed to save the search"
-  },
-  "bookmarks_bookmarkRenamed": {
-    "message": "Bookmark renamed"
-  },
-  "bookmarks_deleteBookmark": {
-    "message": "Delete bookmark"
-  },
-  "bookmarks_deleteBookmarkTitle": {
-    "message": "Delete bookmark?"
-  },
-  "bookmarks_deleteBookmarkMessage": {
-    "message": "This permanently deletes the saved search."
-  },
-  "bookmarks_bookmarkDeleted": {
-    "message": "Bookmark deleted"
-  },
-  "bookmarks_duplicateBookmark": {
-    "message": "Duplicate bookmark"
-  },
-  "bookmarks_bookmarkDuplicated": {
-    "message": "Bookmark duplicated"
-  },
-  "bookmarks_bookmarkMoved": {
-    "message": "Bookmark moved"
-  },
-  "bookmarks_reorderBookmark": {
-    "message": "Reorder bookmark"
-  },
-  "bookmarks_moveBookmark": {
-    "message": "Move bookmark"
-  },
-  "bookmarks_moveBookmarkTo": {
-    "message": "Move to"
-  },
-  "bookmarks_moveBookmarkToRoot": {
-    "message": "folder root"
-  },
-  "bookmarks_moveBookmarkUp": {
-    "message": "Move up"
-  },
-  "bookmarks_moveBookmarkDown": {
-    "message": "Move down"
-  },
-  "bookmarks_archiveBookmark": {
-    "message": "Archive bookmark"
-  },
-  "bookmarks_restoreBookmark": {
-    "message": "Restore bookmark"
-  },
-  "bookmarks_bookmarkArchived": {
-    "message": "Bookmark archived"
-  },
-  "bookmarks_bookmarkRestored": {
-    "message": "Bookmark restored"
-  },
-  "bookmarks_updateBookmark": {
-    "message": "Update to current search"
-  },
-  "bookmarks_bookmarkLocationUnavailable": {
-    "message": "Current trade location is unavailable"
-  },
-  "bookmarks_bookmarkUpdated": {
-    "message": "Bookmark updated"
-  },
-  "bookmarks_moreActions": {
-    "message": "More actions"
-  },
-  "bookmarks_openBookmark": {
-    "message": "Open this search"
-  },
-  "bookmarks_copyBookmarkUrl": {
-    "message": "Copy URL"
-  },
-  "bookmarks_openBookmarkNewTab": {
-    "message": "Open in new tab"
-  },
-  "bookmarks_openBookmarkLive": {
-    "message": "Open live search"
-  },
-  "bookmarks_openAllNoBookmarks": {
-    "message": "No active searches to open."
-  },
-  "bookmarks_openAllOpenedTabs": {
-    "message": "Opened {count} searches in background tabs."
-  },
-  "bookmarks_openAllFailed": {
-    "message": "Could not open all searches ({opened}/{count})."
-  },
-  "bookmarks_markBookmarkComplete": {
-    "message": "Mark as complete"
-  },
-  "bookmarks_markBookmarkPending": {
-    "message": "Mark as pending"
-  },
-  "bookmarks_addCategory": {
-    "message": "Add category"
-  },
-  "bookmarks_uncategorized": {
-    "message": "Uncategorized"
-  },
-  "bookmarks_categoryNamePlaceholder": {
-    "message": "Category name"
-  },
-  "bookmarks_categoryNameRequired": {
-    "message": "Category name is required."
-  },
-  "bookmarks_saveCategory": {
-    "message": "Save category"
-  },
-  "bookmarks_categoryCreated": {
-    "message": "Category created"
-  },
-  "bookmarks_categoryRenamed": {
-    "message": "Category renamed"
-  },
-  "bookmarks_categoryDeleted": {
-    "message": "Category deleted"
-  },
-  "bookmarks_categoryReordered": {
-    "message": "Category order updated"
-  },
-  "bookmarks_deleteCategory": {
-    "message": "Delete category"
-  },
-  "bookmarks_deleteCategoryTitle": {
-    "message": "Delete category?"
-  },
-  "bookmarks_deleteCategoryMessage": {
-    "message": "Bookmarks in this category will move to the folder root."
-  },
-  "bookmarks_renameCategory": {
-    "message": "Rename category"
-  },
-  "bookmarks_moveCategoryUp": {
-    "message": "Move category up"
-  },
-  "bookmarks_moveCategoryDown": {
-    "message": "Move category down"
-  }
+   "actionTitle": {
+      "message": "Poe Trade Plus"
+   },
+   "appDesc": {
+      "message": "Enhances the Path of Exile trade site with bookmarks, history and result tools."
+   },
+   "appName": {
+      "message": "Poe Trade Plus"
+   },
+   "bookmarks_addCategory": {
+      "message": "Add category"
+   },
+   "bookmarks_archiveBookmark": {
+      "message": "Archive bookmark"
+   },
+   "bookmarks_archiveCompleted": {
+      "message": "Archive completed searches"
+   },
+   "bookmarks_archiveFolder": {
+      "message": "Archive entire folder"
+   },
+   "bookmarks_archived": {
+      "message": "Archived"
+   },
+   "bookmarks_ascendancies": {
+      "message": "Ascendancies"
+   },
+   "bookmarks_bookmarkArchived": {
+      "message": "Bookmark archived"
+   },
+   "bookmarks_bookmarkDeleted": {
+      "message": "Bookmark deleted"
+   },
+   "bookmarks_bookmarkDuplicated": {
+      "message": "Bookmark duplicated"
+   },
+   "bookmarks_bookmarkLocationUnavailable": {
+      "message": "Current trade location is unavailable"
+   },
+   "bookmarks_bookmarkMoved": {
+      "message": "Bookmark moved"
+   },
+   "bookmarks_bookmarkNamePlaceholder": {
+      "message": "Bookmark name"
+   },
+   "bookmarks_bookmarkNameRequired": {
+      "message": "Bookmark name is required."
+   },
+   "bookmarks_bookmarkRenamed": {
+      "message": "Bookmark renamed"
+   },
+   "bookmarks_bookmarkRestored": {
+      "message": "Bookmark restored"
+   },
+   "bookmarks_bookmarkSaved": {
+      "message": "Added \"{title}\" to folder"
+   },
+   "bookmarks_bookmarkUpdated": {
+      "message": "Bookmark updated"
+   },
+   "bookmarks_cancel": {
+      "message": "Cancel"
+   },
+   "bookmarks_categoryCreated": {
+      "message": "Category created"
+   },
+   "bookmarks_categoryDeleted": {
+      "message": "Category deleted"
+   },
+   "bookmarks_categoryNamePlaceholder": {
+      "message": "Category name"
+   },
+   "bookmarks_categoryNameRequired": {
+      "message": "Category name is required."
+   },
+   "bookmarks_categoryRenamed": {
+      "message": "Category renamed"
+   },
+   "bookmarks_categoryReordered": {
+      "message": "Category order updated"
+   },
+   "bookmarks_chooseIcon": {
+      "message": "Choose a folder icon"
+   },
+   "bookmarks_collapse": {
+      "message": "Collapse"
+   },
+   "bookmarks_confirmDelete": {
+      "message": "Delete"
+   },
+   "bookmarks_copyBookmarkUrl": {
+      "message": "Copy URL"
+   },
+   "bookmarks_currencies": {
+      "message": "Currencies"
+   },
+   "bookmarks_deleteBookmark": {
+      "message": "Delete bookmark"
+   },
+   "bookmarks_deleteBookmarkMessage": {
+      "message": "This permanently deletes the saved search."
+   },
+   "bookmarks_deleteBookmarkTitle": {
+      "message": "Delete bookmark?"
+   },
+   "bookmarks_deleteCategory": {
+      "message": "Delete category"
+   },
+   "bookmarks_deleteCategoryMessage": {
+      "message": "Bookmarks in this category will move to the folder root."
+   },
+   "bookmarks_deleteCategoryTitle": {
+      "message": "Delete category?"
+   },
+   "bookmarks_deleteFolder": {
+      "message": "Delete folder"
+   },
+   "bookmarks_deleteFolderMessage": {
+      "message": "This permanently deletes the folder and its saved searches."
+   },
+   "bookmarks_deleteFolderTitle": {
+      "message": "Delete folder?"
+   },
+   "bookmarks_duplicateBookmark": {
+      "message": "Duplicate bookmark"
+   },
+   "bookmarks_duplicateFolder": {
+      "message": "Duplicate folder"
+   },
+   "bookmarks_emptyDescription": {
+      "message": "Save your most-used trade searches in folders so you can reopen them quickly later."
+   },
+   "bookmarks_emptyEyebrow": {
+      "message": "Bookmarks"
+   },
+   "bookmarks_emptyTitle": {
+      "message": "Create your first folder"
+   },
+   "bookmarks_expand": {
+      "message": "Expand"
+   },
+   "bookmarks_exportFolder": {
+      "message": "Export folder"
+   },
+   "bookmarks_folderCreated": {
+      "message": "Folder created"
+   },
+   "bookmarks_folderDeleted": {
+      "message": "Folder deleted"
+   },
+   "bookmarks_folderMoved": {
+      "message": "Folder order updated"
+   },
+   "bookmarks_folderNamePlaceholder": {
+      "message": "Folder name"
+   },
+   "bookmarks_folderNameRequired": {
+      "message": "Folder name is required."
+   },
+   "bookmarks_folderRenamed": {
+      "message": "Folder renamed"
+   },
+   "bookmarks_loading": {
+      "message": "Loading…"
+   },
+   "bookmarks_markBookmarkComplete": {
+      "message": "Mark as complete"
+   },
+   "bookmarks_markBookmarkPending": {
+      "message": "Mark as pending"
+   },
+   "bookmarks_moreActions": {
+      "message": "More actions"
+   },
+   "bookmarks_moveBookmark": {
+      "message": "Move bookmark"
+   },
+   "bookmarks_moveBookmarkDown": {
+      "message": "Move down"
+   },
+   "bookmarks_moveBookmarkTo": {
+      "message": "Move to"
+   },
+   "bookmarks_moveBookmarkToRoot": {
+      "message": "folder root"
+   },
+   "bookmarks_moveBookmarkUp": {
+      "message": "Move up"
+   },
+   "bookmarks_moveCategoryDown": {
+      "message": "Move category down"
+   },
+   "bookmarks_moveCategoryUp": {
+      "message": "Move category up"
+   },
+   "bookmarks_moveFolderDown": {
+      "message": "Move folder down"
+   },
+   "bookmarks_moveFolderUp": {
+      "message": "Move folder up"
+   },
+   "bookmarks_new": {
+      "message": "New"
+   },
+   "bookmarks_newFolderTitle": {
+      "message": "New Folder"
+   },
+   "bookmarks_noBookmarks": {
+      "message": "No bookmarks in this folder."
+   },
+   "bookmarks_noFolders": {
+      "message": "No folders yet."
+   },
+   "bookmarks_noIcon": {
+      "message": "No icon"
+   },
+   "bookmarks_openAllFailed": {
+      "message": "Could not open all searches ({opened}/{count})."
+   },
+   "bookmarks_openAllNoBookmarks": {
+      "message": "No active searches to open."
+   },
+   "bookmarks_openAllOpenedTabs": {
+      "message": "Opened {count} searches in background tabs."
+   },
+   "bookmarks_openBookmark": {
+      "message": "Open this search"
+   },
+   "bookmarks_openBookmarkLive": {
+      "message": "Open live search"
+   },
+   "bookmarks_openBookmarkNewTab": {
+      "message": "Open in new tab"
+   },
+   "bookmarks_renameBookmark": {
+      "message": "Rename bookmark"
+   },
+   "bookmarks_renameCategory": {
+      "message": "Rename category"
+   },
+   "bookmarks_renameFolder": {
+      "message": "Rename folder"
+   },
+   "bookmarks_reorderBookmark": {
+      "message": "Reorder bookmark"
+   },
+   "bookmarks_restoreArchivedBookmarks": {
+      "message": "Restore archived searches"
+   },
+   "bookmarks_restoreBookmark": {
+      "message": "Restore bookmark"
+   },
+   "bookmarks_restoreFolder": {
+      "message": "Restore folder"
+   },
+   "bookmarks_saveBookmark": {
+      "message": "Save bookmark"
+   },
+   "bookmarks_saveCategory": {
+      "message": "Save category"
+   },
+   "bookmarks_saveCurrentSearch": {
+      "message": "Save current search"
+   },
+   "bookmarks_saveCurrentSearchFailed": {
+      "message": "Failed to save the search"
+   },
+   "bookmarks_saveCurrentSearchFallbackTitle": {
+      "message": "Trade"
+   },
+   "bookmarks_saveCurrentSearchNotOnTradePage": {
+      "message": "Not on a trade page."
+   },
+   "bookmarks_saveCurrentSearchPending": {
+      "message": "Saving…"
+   },
+   "bookmarks_saveCurrentSearchSelectFolder": {
+      "message": "Select a folder to save the current search."
+   },
+   "bookmarks_saveFolder": {
+      "message": "Save folder"
+   },
+   "bookmarks_showActiveFolders": {
+      "message": "Show active folders"
+   },
+   "bookmarks_showArchivedFolders": {
+      "message": "Show archived folders"
+   },
+   "bookmarks_uncategorized": {
+      "message": "Uncategorized"
+   },
+   "bookmarks_updateBookmark": {
+      "message": "Update to current search"
+   },
+   "history_cancel": {
+      "message": "Cancel"
+   },
+   "history_clearAll": {
+      "message": "Clear all"
+   },
+   "history_clearConfirm": {
+      "message": "Clear"
+   },
+   "history_clearConfirmMessage": {
+      "message": "Clear all saved searches?"
+   },
+   "history_clearConfirmTitle": {
+      "message": "Clear history"
+   },
+   "history_empty": {
+      "message": "No history yet."
+   },
+   "history_error": {
+      "message": "Could not load history."
+   },
+   "history_loading": {
+      "message": "Loading history…"
+   },
+   "history_older": {
+      "message": "Older"
+   },
+   "history_open": {
+      "message": "Open search"
+   },
+   "history_retry": {
+      "message": "Retry"
+   },
+   "history_title": {
+      "message": "History"
+   },
+   "history_today": {
+      "message": "Today"
+   },
+   "history_untitledSearch": {
+      "message": "Untitled search"
+   },
+   "history_yesterday": {
+      "message": "Yesterday"
+   },
+   "pinned_clear": {
+      "message": "Clear all"
+   },
+   "pinned_collapse": {
+      "message": "Collapse"
+   },
+   "pinned_empty": {
+      "message": "No pinned items yet. Use the Pin button on trade results."
+   },
+   "pinned_expand": {
+      "message": "Expand"
+   },
+   "pinned_scrollTo": {
+      "message": "Scroll to"
+   },
+   "pinned_sessionNote": {
+      "message": "Pinned items are cleared when you start a new search or reload the page."
+   },
+   "pinned_title": {
+      "message": "Pinned"
+   },
+   "pinned_unpin": {
+      "message": "Unpin"
+   },
+   "search_tradeFallback": {
+      "message": "Search"
+   }
 }

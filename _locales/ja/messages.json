@@ -1,368 +1,368 @@
 {
-  "appName": {
-    "message": "Poe Trade Plus"
-  },
-  "appDesc": {
-    "message": "ブックマーク、履歴、結果ツールを使用して Path of Exile 取引サイトを強化します。"
-  },
-  "actionTitle": {
-    "message": "Poe Trade Plus"
-  },
-  "search_tradeFallback": {
-    "message": "検索"
-  },
-  "history_untitledSearch": {
-    "message": "無題の検索"
-  },
-  "history_title": {
-    "message": "歴史"
-  },
-  "history_clearAll": {
-    "message": "すべてクリア"
-  },
-  "history_empty": {
-    "message": "まだ履歴がありません。"
-  },
-  "history_loading": {
-    "message": "履歴を読み込み中…"
-  },
-  "history_error": {
-    "message": "履歴を読み込めませんでした。"
-  },
-  "history_today": {
-    "message": "今日"
-  },
-  "history_yesterday": {
-    "message": "昨日"
-  },
-  "history_older": {
-    "message": "古い"
-  },
-  "history_clearConfirmTitle": {
-    "message": "履歴をクリアする"
-  },
-  "history_clearConfirmMessage": {
-    "message": "保存された検索をすべてクリアしますか?"
-  },
-  "history_clearConfirm": {
-    "message": "クリア"
-  },
-  "history_cancel": {
-    "message": "キャンセル"
-  },
-  "history_open": {
-    "message": "検索を開く"
-  },
-  "history_retry": {
-    "message": "リトライ"
-  },
-  "pinned_title": {
-    "message": "固定された"
-  },
-  "pinned_scrollTo": {
-    "message": "までスクロールします"
-  },
-  "pinned_unpin": {
-    "message": "固定を解除する"
-  },
-  "pinned_collapse": {
-    "message": "崩壊"
-  },
-  "pinned_expand": {
-    "message": "拡大する"
-  },
-  "pinned_clear": {
-    "message": "すべてクリア"
-  },
-  "pinned_empty": {
-    "message": "ピン留めされたアイテムはまだありません。取引結果のピンボタンを使用してください。"
-  },
-  "pinned_sessionNote": {
-    "message": "ピン留めされたアイテムは、新しい検索を開始するか、ページをリロードするとクリアされます。"
-  },
-  "bookmarks_new": {
-    "message": "新しい"
-  },
-  "bookmarks_newFolderTitle": {
-    "message": "新しいフォルダー"
-  },
-  "bookmarks_emptyEyebrow": {
-    "message": "ブックマーク"
-  },
-  "bookmarks_emptyTitle": {
-    "message": "最初のフォルダーを作成する"
-  },
-  "bookmarks_emptyDescription": {
-    "message": "最もよく使用する取引検索をフォルダーに保存すると、後ですぐに再度開くことができます。"
-  },
-  "bookmarks_folderNamePlaceholder": {
-    "message": "フォルダ名"
-  },
-  "bookmarks_folderNameRequired": {
-    "message": "フォルダー名は必須です。"
-  },
-  "bookmarks_cancel": {
-    "message": "キャンセル"
-  },
-  "bookmarks_saveFolder": {
-    "message": "保存フォルダー"
-  },
-  "bookmarks_chooseIcon": {
-    "message": "フォルダーアイコンを選択してください"
-  },
-  "bookmarks_noIcon": {
-    "message": "アイコンなし"
-  },
-  "bookmarks_currencies": {
-    "message": "通貨"
-  },
-  "bookmarks_ascendancies": {
-    "message": "アセンダンシー"
-  },
-  "bookmarks_folderCreated": {
-    "message": "フォルダが作成されました"
-  },
-  "bookmarks_folderRenamed": {
-    "message": "フォルダーの名前が変更されました"
-  },
-  "bookmarks_folderDeleted": {
-    "message": "フォルダが削除されました"
-  },
-  "bookmarks_renameFolder": {
-    "message": "フォルダーの名前を変更する"
-  },
-  "bookmarks_deleteFolder": {
-    "message": "フォルダの削除"
-  },
-  "bookmarks_deleteFolderTitle": {
-    "message": "フォルダを削除しますか?"
-  },
-  "bookmarks_deleteFolderMessage": {
-    "message": "これにより、フォルダーとその保存された検索が完全に削除されます。"
-  },
-  "bookmarks_confirmDelete": {
-    "message": "消去"
-  },
-  "bookmarks_expand": {
-    "message": "拡大する"
-  },
-  "bookmarks_exportFolder": {
-    "message": "エクスポートフォルダー"
-  },
-  "bookmarks_duplicateFolder": {
-    "message": "フォルダの重複"
-  },
-  "bookmarks_archiveCompleted": {
-    "message": "完了した検索をアーカイブする"
-  },
-  "bookmarks_archiveFolder": {
-    "message": "フォルダー全体をアーカイブする"
-  },
-  "bookmarks_restoreFolder": {
-    "message": "フォルダを復元する"
-  },
-  "bookmarks_restoreArchivedBookmarks": {
-    "message": "アーカイブされた検索を復元する"
-  },
-  "bookmarks_collapse": {
-    "message": "崩壊"
-  },
-  "bookmarks_archived": {
-    "message": "アーカイブ済み"
-  },
-  "bookmarks_showArchivedFolders": {
-    "message": "アーカイブされたフォルダーを表示する"
-  },
-  "bookmarks_showActiveFolders": {
-    "message": "アクティブなフォルダーを表示する"
-  },
-  "bookmarks_moveFolderUp": {
-    "message": "フォルダを上に移動"
-  },
-  "bookmarks_moveFolderDown": {
-    "message": "フォルダーを下に移動"
-  },
-  "bookmarks_folderMoved": {
-    "message": "フォルダーの順序が更新されました"
-  },
-  "bookmarks_loading": {
-    "message": "読み込み中…"
-  },
-  "bookmarks_noFolders": {
-    "message": "まだフォルダがありません。"
-  },
-  "bookmarks_noBookmarks": {
-    "message": "このフォルダにはブックマークがありません。"
-  },
-  "bookmarks_bookmarkNamePlaceholder": {
-    "message": "ブックマーク名"
-  },
-  "bookmarks_bookmarkNameRequired": {
-    "message": "ブックマーク名は必須です。"
-  },
-  "bookmarks_renameBookmark": {
-    "message": "ブックマークの名前を変更する"
-  },
-  "bookmarks_saveBookmark": {
-    "message": "ブックマークの保存"
-  },
-  "bookmarks_bookmarkSaved": {
-    "message": "「{title}」をフォルダに追加しました"
-  },
-  "bookmarks_saveCurrentSearch": {
-    "message": "現在の検索を保存する"
-  },
-  "bookmarks_saveCurrentSearchPending": {
-    "message": "保存中…"
-  },
-  "bookmarks_saveCurrentSearchNotOnTradePage": {
-    "message": "取引ページにはありません。"
-  },
-  "bookmarks_saveCurrentSearchSelectFolder": {
-    "message": "現在の検索を保存するフォルダーを選択します。"
-  },
-  "bookmarks_saveCurrentSearchFallbackTitle": {
-    "message": "貿易"
-  },
-  "bookmarks_saveCurrentSearchFailed": {
-    "message": "検索を保存できませんでした"
-  },
-  "bookmarks_bookmarkRenamed": {
-    "message": "ブックマークの名前が変更されました"
-  },
-  "bookmarks_deleteBookmark": {
-    "message": "ブックマークを削除する"
-  },
-  "bookmarks_deleteBookmarkTitle": {
-    "message": "ブックマークを削除しますか?"
-  },
-  "bookmarks_deleteBookmarkMessage": {
-    "message": "これにより、保存された検索が完全に削除されます。"
-  },
-  "bookmarks_bookmarkDeleted": {
-    "message": "ブックマークが削除されました"
-  },
-  "bookmarks_duplicateBookmark": {
-    "message": "ブックマークの重複"
-  },
-  "bookmarks_bookmarkDuplicated": {
-    "message": "ブックマークが複製されました"
-  },
-  "bookmarks_bookmarkMoved": {
-    "message": "ブックマークが移動されました"
-  },
-  "bookmarks_reorderBookmark": {
-    "message": "ブックマークを並べ替える"
-  },
-  "bookmarks_moveBookmark": {
-    "message": "ブックマークを移動する"
-  },
-  "bookmarks_moveBookmarkTo": {
-    "message": "に移動します"
-  },
-  "bookmarks_moveBookmarkToRoot": {
-    "message": "フォルダルート"
-  },
-  "bookmarks_moveBookmarkUp": {
-    "message": "上に移動"
-  },
-  "bookmarks_moveBookmarkDown": {
-    "message": "下に移動"
-  },
-  "bookmarks_archiveBookmark": {
-    "message": "アーカイブブックマーク"
-  },
-  "bookmarks_restoreBookmark": {
-    "message": "ブックマークを復元する"
-  },
-  "bookmarks_bookmarkArchived": {
-    "message": "ブックマークがアーカイブされました"
-  },
-  "bookmarks_bookmarkRestored": {
-    "message": "ブックマークが復元されました"
-  },
-  "bookmarks_updateBookmark": {
-    "message": "現在の検索を更新する"
-  },
-  "bookmarks_bookmarkLocationUnavailable": {
-    "message": "現在の取引場所は利用できません"
-  },
-  "bookmarks_bookmarkUpdated": {
-    "message": "ブックマークが更新されました"
-  },
-  "bookmarks_moreActions": {
-    "message": "さらなるアクション"
-  },
-  "bookmarks_openBookmark": {
-    "message": "この検索を開く"
-  },
-  "bookmarks_copyBookmarkUrl": {
-    "message": "URLをコピー"
-  },
-  "bookmarks_openBookmarkNewTab": {
-    "message": "新しいタブで開く"
-  },
-  "bookmarks_openBookmarkLive": {
-    "message": "ライブ検索を開く"
-  },
-  "bookmarks_openAllNoBookmarks": {
-    "message": "開くアクティブな検索はありません。"
-  },
-  "bookmarks_openAllOpenedTabs": {
-    "message": "バックグラウンド タブで {count} 件の検索を開きました。"
-  },
-  "bookmarks_openAllFailed": {
-    "message": "すべての検索を開くことができませんでした ({opened}/{count})。"
-  },
-  "bookmarks_markBookmarkComplete": {
-    "message": "完了としてマークする"
-  },
-  "bookmarks_markBookmarkPending": {
-    "message": "保留中としてマークする"
-  },
-  "bookmarks_addCategory": {
-    "message": "カテゴリを追加"
-  },
-  "bookmarks_uncategorized": {
-    "message": "未分類"
-  },
-  "bookmarks_categoryNamePlaceholder": {
-    "message": "カテゴリ名"
-  },
-  "bookmarks_categoryNameRequired": {
-    "message": "カテゴリ名は必須です。"
-  },
-  "bookmarks_saveCategory": {
-    "message": "カテゴリを保存"
-  },
-  "bookmarks_categoryCreated": {
-    "message": "カテゴリが作成されました"
-  },
-  "bookmarks_categoryRenamed": {
-    "message": "カテゴリの名前が変更されました"
-  },
-  "bookmarks_categoryDeleted": {
-    "message": "カテゴリが削除されました"
-  },
-  "bookmarks_categoryReordered": {
-    "message": "カテゴリの順序が更新されました"
-  },
-  "bookmarks_deleteCategory": {
-    "message": "カテゴリの削除"
-  },
-  "bookmarks_deleteCategoryTitle": {
-    "message": "カテゴリを削除しますか?"
-  },
-  "bookmarks_deleteCategoryMessage": {
-    "message": "このカテゴリのブックマークはフォルダー ルートに移動します。"
-  },
-  "bookmarks_renameCategory": {
-    "message": "カテゴリの名前を変更"
-  },
-  "bookmarks_moveCategoryUp": {
-    "message": "カテゴリを上に移動"
-  },
-  "bookmarks_moveCategoryDown": {
-    "message": "カテゴリを下に移動"
-  }
+   "actionTitle": {
+      "message": "Poe Trade Plus"
+   },
+   "appDesc": {
+      "message": "ブックマーク、履歴、結果ツールを使用して Path of Exile 取引サイトを強化します。"
+   },
+   "appName": {
+      "message": "Poe Trade Plus"
+   },
+   "bookmarks_addCategory": {
+      "message": "カテゴリを追加"
+   },
+   "bookmarks_archiveBookmark": {
+      "message": "アーカイブブックマーク"
+   },
+   "bookmarks_archiveCompleted": {
+      "message": "完了した検索をアーカイブする"
+   },
+   "bookmarks_archiveFolder": {
+      "message": "フォルダー全体をアーカイブする"
+   },
+   "bookmarks_archived": {
+      "message": "アーカイブ済み"
+   },
+   "bookmarks_ascendancies": {
+      "message": "アセンダンシー"
+   },
+   "bookmarks_bookmarkArchived": {
+      "message": "ブックマークがアーカイブされました"
+   },
+   "bookmarks_bookmarkDeleted": {
+      "message": "ブックマークが削除されました"
+   },
+   "bookmarks_bookmarkDuplicated": {
+      "message": "ブックマークが複製されました"
+   },
+   "bookmarks_bookmarkLocationUnavailable": {
+      "message": "現在の取引場所は利用できません"
+   },
+   "bookmarks_bookmarkMoved": {
+      "message": "ブックマークが移動されました"
+   },
+   "bookmarks_bookmarkNamePlaceholder": {
+      "message": "ブックマーク名"
+   },
+   "bookmarks_bookmarkNameRequired": {
+      "message": "ブックマーク名は必須です。"
+   },
+   "bookmarks_bookmarkRenamed": {
+      "message": "ブックマークの名前が変更されました"
+   },
+   "bookmarks_bookmarkRestored": {
+      "message": "ブックマークが復元されました"
+   },
+   "bookmarks_bookmarkSaved": {
+      "message": "「{title}」をフォルダに追加しました"
+   },
+   "bookmarks_bookmarkUpdated": {
+      "message": "ブックマークが更新されました"
+   },
+   "bookmarks_cancel": {
+      "message": "キャンセル"
+   },
+   "bookmarks_categoryCreated": {
+      "message": "カテゴリが作成されました"
+   },
+   "bookmarks_categoryDeleted": {
+      "message": "カテゴリが削除されました"
+   },
+   "bookmarks_categoryNamePlaceholder": {
+      "message": "カテゴリ名"
+   },
+   "bookmarks_categoryNameRequired": {
+      "message": "カテゴリ名は必須です。"
+   },
+   "bookmarks_categoryRenamed": {
+      "message": "カテゴリの名前が変更されました"
+   },
+   "bookmarks_categoryReordered": {
+      "message": "カテゴリの順序が更新されました"
+   },
+   "bookmarks_chooseIcon": {
+      "message": "フォルダーアイコンを選択してください"
+   },
+   "bookmarks_collapse": {
+      "message": "崩壊"
+   },
+   "bookmarks_confirmDelete": {
+      "message": "消去"
+   },
+   "bookmarks_copyBookmarkUrl": {
+      "message": "URLをコピー"
+   },
+   "bookmarks_currencies": {
+      "message": "通貨"
+   },
+   "bookmarks_deleteBookmark": {
+      "message": "ブックマークを削除する"
+   },
+   "bookmarks_deleteBookmarkMessage": {
+      "message": "これにより、保存された検索が完全に削除されます。"
+   },
+   "bookmarks_deleteBookmarkTitle": {
+      "message": "ブックマークを削除しますか?"
+   },
+   "bookmarks_deleteCategory": {
+      "message": "カテゴリの削除"
+   },
+   "bookmarks_deleteCategoryMessage": {
+      "message": "このカテゴリのブックマークはフォルダー ルートに移動します。"
+   },
+   "bookmarks_deleteCategoryTitle": {
+      "message": "カテゴリを削除しますか?"
+   },
+   "bookmarks_deleteFolder": {
+      "message": "フォルダの削除"
+   },
+   "bookmarks_deleteFolderMessage": {
+      "message": "これにより、フォルダーとその保存された検索が完全に削除されます。"
+   },
+   "bookmarks_deleteFolderTitle": {
+      "message": "フォルダを削除しますか?"
+   },
+   "bookmarks_duplicateBookmark": {
+      "message": "ブックマークの重複"
+   },
+   "bookmarks_duplicateFolder": {
+      "message": "フォルダの重複"
+   },
+   "bookmarks_emptyDescription": {
+      "message": "最もよく使用する取引検索をフォルダーに保存すると、後ですぐに再度開くことができます。"
+   },
+   "bookmarks_emptyEyebrow": {
+      "message": "ブックマーク"
+   },
+   "bookmarks_emptyTitle": {
+      "message": "最初のフォルダーを作成する"
+   },
+   "bookmarks_expand": {
+      "message": "拡大する"
+   },
+   "bookmarks_exportFolder": {
+      "message": "エクスポートフォルダー"
+   },
+   "bookmarks_folderCreated": {
+      "message": "フォルダが作成されました"
+   },
+   "bookmarks_folderDeleted": {
+      "message": "フォルダが削除されました"
+   },
+   "bookmarks_folderMoved": {
+      "message": "フォルダーの順序が更新されました"
+   },
+   "bookmarks_folderNamePlaceholder": {
+      "message": "フォルダ名"
+   },
+   "bookmarks_folderNameRequired": {
+      "message": "フォルダー名は必須です。"
+   },
+   "bookmarks_folderRenamed": {
+      "message": "フォルダーの名前が変更されました"
+   },
+   "bookmarks_loading": {
+      "message": "読み込み中…"
+   },
+   "bookmarks_markBookmarkComplete": {
+      "message": "完了としてマークする"
+   },
+   "bookmarks_markBookmarkPending": {
+      "message": "保留中としてマークする"
+   },
+   "bookmarks_moreActions": {
+      "message": "さらなるアクション"
+   },
+   "bookmarks_moveBookmark": {
+      "message": "ブックマークを移動する"
+   },
+   "bookmarks_moveBookmarkDown": {
+      "message": "下に移動"
+   },
+   "bookmarks_moveBookmarkTo": {
+      "message": "に移動します"
+   },
+   "bookmarks_moveBookmarkToRoot": {
+      "message": "フォルダルート"
+   },
+   "bookmarks_moveBookmarkUp": {
+      "message": "上に移動"
+   },
+   "bookmarks_moveCategoryDown": {
+      "message": "カテゴリを下に移動"
+   },
+   "bookmarks_moveCategoryUp": {
+      "message": "カテゴリを上に移動"
+   },
+   "bookmarks_moveFolderDown": {
+      "message": "フォルダーを下に移動"
+   },
+   "bookmarks_moveFolderUp": {
+      "message": "フォルダを上に移動"
+   },
+   "bookmarks_new": {
+      "message": "新しい"
+   },
+   "bookmarks_newFolderTitle": {
+      "message": "新しいフォルダー"
+   },
+   "bookmarks_noBookmarks": {
+      "message": "このフォルダにはブックマークがありません。"
+   },
+   "bookmarks_noFolders": {
+      "message": "まだフォルダがありません。"
+   },
+   "bookmarks_noIcon": {
+      "message": "アイコンなし"
+   },
+   "bookmarks_openAllFailed": {
+      "message": "すべての検索を開くことができませんでした ({opened}/{count})。"
+   },
+   "bookmarks_openAllNoBookmarks": {
+      "message": "開くアクティブな検索はありません。"
+   },
+   "bookmarks_openAllOpenedTabs": {
+      "message": "バックグラウンド タブで {count} 件の検索を開きました。"
+   },
+   "bookmarks_openBookmark": {
+      "message": "この検索を開く"
+   },
+   "bookmarks_openBookmarkLive": {
+      "message": "ライブ検索を開く"
+   },
+   "bookmarks_openBookmarkNewTab": {
+      "message": "新しいタブで開く"
+   },
+   "bookmarks_renameBookmark": {
+      "message": "ブックマークの名前を変更する"
+   },
+   "bookmarks_renameCategory": {
+      "message": "カテゴリの名前を変更"
+   },
+   "bookmarks_renameFolder": {
+      "message": "フォルダーの名前を変更する"
+   },
+   "bookmarks_reorderBookmark": {
+      "message": "ブックマークを並べ替える"
+   },
+   "bookmarks_restoreArchivedBookmarks": {
+      "message": "アーカイブされた検索を復元する"
+   },
+   "bookmarks_restoreBookmark": {
+      "message": "ブックマークを復元する"
+   },
+   "bookmarks_restoreFolder": {
+      "message": "フォルダを復元する"
+   },
+   "bookmarks_saveBookmark": {
+      "message": "ブックマークの保存"
+   },
+   "bookmarks_saveCategory": {
+      "message": "カテゴリを保存"
+   },
+   "bookmarks_saveCurrentSearch": {
+      "message": "現在の検索を保存する"
+   },
+   "bookmarks_saveCurrentSearchFailed": {
+      "message": "検索を保存できませんでした"
+   },
+   "bookmarks_saveCurrentSearchFallbackTitle": {
+      "message": "貿易"
+   },
+   "bookmarks_saveCurrentSearchNotOnTradePage": {
+      "message": "取引ページにはありません。"
+   },
+   "bookmarks_saveCurrentSearchPending": {
+      "message": "保存中…"
+   },
+   "bookmarks_saveCurrentSearchSelectFolder": {
+      "message": "現在の検索を保存するフォルダーを選択します。"
+   },
+   "bookmarks_saveFolder": {
+      "message": "保存フォルダー"
+   },
+   "bookmarks_showActiveFolders": {
+      "message": "アクティブなフォルダーを表示する"
+   },
+   "bookmarks_showArchivedFolders": {
+      "message": "アーカイブされたフォルダーを表示する"
+   },
+   "bookmarks_uncategorized": {
+      "message": "未分類"
+   },
+   "bookmarks_updateBookmark": {
+      "message": "現在の検索を更新する"
+   },
+   "history_cancel": {
+      "message": "キャンセル"
+   },
+   "history_clearAll": {
+      "message": "すべてクリア"
+   },
+   "history_clearConfirm": {
+      "message": "クリア"
+   },
+   "history_clearConfirmMessage": {
+      "message": "保存された検索をすべてクリアしますか?"
+   },
+   "history_clearConfirmTitle": {
+      "message": "履歴をクリアする"
+   },
+   "history_empty": {
+      "message": "まだ履歴がありません。"
+   },
+   "history_error": {
+      "message": "履歴を読み込めませんでした。"
+   },
+   "history_loading": {
+      "message": "履歴を読み込み中…"
+   },
+   "history_older": {
+      "message": "古い"
+   },
+   "history_open": {
+      "message": "検索を開く"
+   },
+   "history_retry": {
+      "message": "リトライ"
+   },
+   "history_title": {
+      "message": "歴史"
+   },
+   "history_today": {
+      "message": "今日"
+   },
+   "history_untitledSearch": {
+      "message": "無題の検索"
+   },
+   "history_yesterday": {
+      "message": "昨日"
+   },
+   "pinned_clear": {
+      "message": "すべてクリア"
+   },
+   "pinned_collapse": {
+      "message": "崩壊"
+   },
+   "pinned_empty": {
+      "message": "ピン留めされたアイテムはまだありません。取引結果のピンボタンを使用してください。"
+   },
+   "pinned_expand": {
+      "message": "拡大する"
+   },
+   "pinned_scrollTo": {
+      "message": "までスクロールします"
+   },
+   "pinned_sessionNote": {
+      "message": "ピン留めされたアイテムは、新しい検索を開始するか、ページをリロードするとクリアされます。"
+   },
+   "pinned_title": {
+      "message": "固定された"
+   },
+   "pinned_unpin": {
+      "message": "固定を解除する"
+   },
+   "search_tradeFallback": {
+      "message": "検索"
+   }
 }

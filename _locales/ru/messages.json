@@ -1,368 +1,368 @@
 {
-  "appName": {
-    "message": "Poe Trade Plus"
-  },
-  "appDesc": {
-    "message": "Улучшает торговый сайт Path of Exile закладками, историей и инструментами для получения результатов."
-  },
-  "actionTitle": {
-    "message": "Poe Trade Plus"
-  },
-  "search_tradeFallback": {
-    "message": "Поиск"
-  },
-  "history_untitledSearch": {
-    "message": "Поиск без названия"
-  },
-  "history_title": {
-    "message": "История"
-  },
-  "history_clearAll": {
-    "message": "Очистить все"
-  },
-  "history_empty": {
-    "message": "Истории пока нет."
-  },
-  "history_loading": {
-    "message": "Загрузка истории…"
-  },
-  "history_error": {
-    "message": "Не удалось загрузить историю."
-  },
-  "history_today": {
-    "message": "Сегодня"
-  },
-  "history_yesterday": {
-    "message": "Вчера"
-  },
-  "history_older": {
-    "message": "Старше"
-  },
-  "history_clearConfirmTitle": {
-    "message": "Очистить историю"
-  },
-  "history_clearConfirmMessage": {
-    "message": "Удалить все сохраненные поисковые запросы?"
-  },
-  "history_clearConfirm": {
-    "message": "Прозрачный"
-  },
-  "history_cancel": {
-    "message": "Отмена"
-  },
-  "history_open": {
-    "message": "Открыть поиск"
-  },
-  "history_retry": {
-    "message": "Повторить попытку"
-  },
-  "pinned_title": {
-    "message": "Закреплено"
-  },
-  "pinned_scrollTo": {
-    "message": "Прокрутите до"
-  },
-  "pinned_unpin": {
-    "message": "Открепить"
-  },
-  "pinned_collapse": {
-    "message": "Крах"
-  },
-  "pinned_expand": {
-    "message": "Расширять"
-  },
-  "pinned_clear": {
-    "message": "Очистить все"
-  },
-  "pinned_empty": {
-    "message": "Закрепленных элементов пока нет. Используйте кнопку «Закрепить» на результатах торговли."
-  },
-  "pinned_sessionNote": {
-    "message": "Закрепленные элементы удаляются, когда вы начинаете новый поиск или перезагружаете страницу."
-  },
-  "bookmarks_new": {
-    "message": "Новый"
-  },
-  "bookmarks_newFolderTitle": {
-    "message": "Новая папка"
-  },
-  "bookmarks_emptyEyebrow": {
-    "message": "Закладки"
-  },
-  "bookmarks_emptyTitle": {
-    "message": "Создайте свою первую папку"
-  },
-  "bookmarks_emptyDescription": {
-    "message": "Сохраняйте наиболее часто используемые поисковые запросы по сделкам в папках, чтобы их можно было быстро открыть позже."
-  },
-  "bookmarks_folderNamePlaceholder": {
-    "message": "Имя папки"
-  },
-  "bookmarks_folderNameRequired": {
-    "message": "Укажите имя папки."
-  },
-  "bookmarks_cancel": {
-    "message": "Отмена"
-  },
-  "bookmarks_saveFolder": {
-    "message": "Сохранить папку"
-  },
-  "bookmarks_chooseIcon": {
-    "message": "Выберите значок папки"
-  },
-  "bookmarks_noIcon": {
-    "message": "Нет значка"
-  },
-  "bookmarks_currencies": {
-    "message": "Валюты"
-  },
-  "bookmarks_ascendancies": {
-    "message": "Восхождения"
-  },
-  "bookmarks_folderCreated": {
-    "message": "Папка создана"
-  },
-  "bookmarks_folderRenamed": {
-    "message": "Папка переименована"
-  },
-  "bookmarks_folderDeleted": {
-    "message": "Папка удалена"
-  },
-  "bookmarks_renameFolder": {
-    "message": "Переименовать папку"
-  },
-  "bookmarks_deleteFolder": {
-    "message": "Удалить папку"
-  },
-  "bookmarks_deleteFolderTitle": {
-    "message": "Удалить папку?"
-  },
-  "bookmarks_deleteFolderMessage": {
-    "message": "При этом папка и сохраненные результаты поиска будут удалены без возможности восстановления."
-  },
-  "bookmarks_confirmDelete": {
-    "message": "Удалить"
-  },
-  "bookmarks_expand": {
-    "message": "Расширять"
-  },
-  "bookmarks_exportFolder": {
-    "message": "Экспортировать папку"
-  },
-  "bookmarks_duplicateFolder": {
-    "message": "Дублировать папку"
-  },
-  "bookmarks_archiveCompleted": {
-    "message": "Архивировать завершенные поиски"
-  },
-  "bookmarks_archiveFolder": {
-    "message": "Архивировать всю папку"
-  },
-  "bookmarks_restoreFolder": {
-    "message": "Восстановить папку"
-  },
-  "bookmarks_restoreArchivedBookmarks": {
-    "message": "Восстановить архивированные поисковые запросы"
-  },
-  "bookmarks_collapse": {
-    "message": "Крах"
-  },
-  "bookmarks_archived": {
-    "message": "В архиве"
-  },
-  "bookmarks_showArchivedFolders": {
-    "message": "Показать заархивированные папки"
-  },
-  "bookmarks_showActiveFolders": {
-    "message": "Показать активные папки"
-  },
-  "bookmarks_moveFolderUp": {
-    "message": "Переместить папку вверх"
-  },
-  "bookmarks_moveFolderDown": {
-    "message": "Переместить папку вниз"
-  },
-  "bookmarks_folderMoved": {
-    "message": "Порядок папок обновлен."
-  },
-  "bookmarks_loading": {
-    "message": "Загрузка…"
-  },
-  "bookmarks_noFolders": {
-    "message": "Папок пока нет."
-  },
-  "bookmarks_noBookmarks": {
-    "message": "В этой папке нет закладок."
-  },
-  "bookmarks_bookmarkNamePlaceholder": {
-    "message": "Имя закладки"
-  },
-  "bookmarks_bookmarkNameRequired": {
-    "message": "Укажите имя закладки."
-  },
-  "bookmarks_renameBookmark": {
-    "message": "Переименовать закладку"
-  },
-  "bookmarks_saveBookmark": {
-    "message": "Сохранить закладку"
-  },
-  "bookmarks_bookmarkSaved": {
-    "message": "Добавлен \"{title}\" в папку."
-  },
-  "bookmarks_saveCurrentSearch": {
-    "message": "Сохранить текущий поиск"
-  },
-  "bookmarks_saveCurrentSearchPending": {
-    "message": "Сохранение…"
-  },
-  "bookmarks_saveCurrentSearchNotOnTradePage": {
-    "message": "Не на торговой странице."
-  },
-  "bookmarks_saveCurrentSearchSelectFolder": {
-    "message": "Выберите папку для сохранения текущего поиска."
-  },
-  "bookmarks_saveCurrentSearchFallbackTitle": {
-    "message": "Торговля"
-  },
-  "bookmarks_saveCurrentSearchFailed": {
-    "message": "Не удалось сохранить поиск."
-  },
-  "bookmarks_bookmarkRenamed": {
-    "message": "Закладка переименована"
-  },
-  "bookmarks_deleteBookmark": {
-    "message": "Удалить закладку"
-  },
-  "bookmarks_deleteBookmarkTitle": {
-    "message": "Удалить закладку?"
-  },
-  "bookmarks_deleteBookmarkMessage": {
-    "message": "Это навсегда удалит сохраненный поиск."
-  },
-  "bookmarks_bookmarkDeleted": {
-    "message": "Закладка удалена"
-  },
-  "bookmarks_duplicateBookmark": {
-    "message": "Дублировать закладку"
-  },
-  "bookmarks_bookmarkDuplicated": {
-    "message": "Закладка продублирована"
-  },
-  "bookmarks_bookmarkMoved": {
-    "message": "Закладка перемещена"
-  },
-  "bookmarks_reorderBookmark": {
-    "message": "Изменить порядок закладок"
-  },
-  "bookmarks_moveBookmark": {
-    "message": "Переместить закладку"
-  },
-  "bookmarks_moveBookmarkTo": {
-    "message": "Перейти к"
-  },
-  "bookmarks_moveBookmarkToRoot": {
-    "message": "корень папки"
-  },
-  "bookmarks_moveBookmarkUp": {
-    "message": "Вверх"
-  },
-  "bookmarks_moveBookmarkDown": {
-    "message": "Двигаться вниз"
-  },
-  "bookmarks_archiveBookmark": {
-    "message": "Закладка архива"
-  },
-  "bookmarks_restoreBookmark": {
-    "message": "Восстановить закладку"
-  },
-  "bookmarks_bookmarkArchived": {
-    "message": "Закладка в архиве"
-  },
-  "bookmarks_bookmarkRestored": {
-    "message": "Закладка восстановлена"
-  },
-  "bookmarks_updateBookmark": {
-    "message": "Обновить текущий поиск"
-  },
-  "bookmarks_bookmarkLocationUnavailable": {
-    "message": "Текущее торговое местоположение недоступно."
-  },
-  "bookmarks_bookmarkUpdated": {
-    "message": "Закладка обновлена"
-  },
-  "bookmarks_moreActions": {
-    "message": "Дополнительные действия"
-  },
-  "bookmarks_openBookmark": {
-    "message": "Открыть этот поиск"
-  },
-  "bookmarks_copyBookmarkUrl": {
-    "message": "Копировать URL"
-  },
-  "bookmarks_openBookmarkNewTab": {
-    "message": "Открыть в новой вкладке"
-  },
-  "bookmarks_openBookmarkLive": {
-    "message": "Открыть живой поиск"
-  },
-  "bookmarks_openAllNoBookmarks": {
-    "message": "Нет активных поисков для открытия."
-  },
-  "bookmarks_openAllOpenedTabs": {
-    "message": "Открыто поисковых запросов: {count} на фоновых вкладках."
-  },
-  "bookmarks_openAllFailed": {
-    "message": "Не удалось открыть все поисковые запросы ({opened}/{count})."
-  },
-  "bookmarks_markBookmarkComplete": {
-    "message": "Отметить как завершенное"
-  },
-  "bookmarks_markBookmarkPending": {
-    "message": "Отметить как ожидающее рассмотрения"
-  },
-  "bookmarks_addCategory": {
-    "message": "Добавить категорию"
-  },
-  "bookmarks_uncategorized": {
-    "message": "Без категории"
-  },
-  "bookmarks_categoryNamePlaceholder": {
-    "message": "Название категории"
-  },
-  "bookmarks_categoryNameRequired": {
-    "message": "Укажите название категории."
-  },
-  "bookmarks_saveCategory": {
-    "message": "Сохранить категорию"
-  },
-  "bookmarks_categoryCreated": {
-    "message": "Категория создана"
-  },
-  "bookmarks_categoryRenamed": {
-    "message": "Категория переименована"
-  },
-  "bookmarks_categoryDeleted": {
-    "message": "Категория удалена"
-  },
-  "bookmarks_categoryReordered": {
-    "message": "Порядок категорий обновлен."
-  },
-  "bookmarks_deleteCategory": {
-    "message": "Удалить категорию"
-  },
-  "bookmarks_deleteCategoryTitle": {
-    "message": "Удалить категорию?"
-  },
-  "bookmarks_deleteCategoryMessage": {
-    "message": "Закладки этой категории будут перемещены в корень папки."
-  },
-  "bookmarks_renameCategory": {
-    "message": "Переименовать категорию"
-  },
-  "bookmarks_moveCategoryUp": {
-    "message": "Переместить категорию вверх"
-  },
-  "bookmarks_moveCategoryDown": {
-    "message": "Переместить категорию вниз"
-  }
+   "actionTitle": {
+      "message": "Poe Trade Plus"
+   },
+   "appDesc": {
+      "message": "Улучшает торговый сайт Path of Exile закладками, историей и инструментами для получения результатов."
+   },
+   "appName": {
+      "message": "Poe Trade Plus"
+   },
+   "bookmarks_addCategory": {
+      "message": "Добавить категорию"
+   },
+   "bookmarks_archiveBookmark": {
+      "message": "Закладка архива"
+   },
+   "bookmarks_archiveCompleted": {
+      "message": "Архивировать завершенные поиски"
+   },
+   "bookmarks_archiveFolder": {
+      "message": "Архивировать всю папку"
+   },
+   "bookmarks_archived": {
+      "message": "В архиве"
+   },
+   "bookmarks_ascendancies": {
+      "message": "Восхождения"
+   },
+   "bookmarks_bookmarkArchived": {
+      "message": "Закладка в архиве"
+   },
+   "bookmarks_bookmarkDeleted": {
+      "message": "Закладка удалена"
+   },
+   "bookmarks_bookmarkDuplicated": {
+      "message": "Закладка продублирована"
+   },
+   "bookmarks_bookmarkLocationUnavailable": {
+      "message": "Текущее торговое местоположение недоступно."
+   },
+   "bookmarks_bookmarkMoved": {
+      "message": "Закладка перемещена"
+   },
+   "bookmarks_bookmarkNamePlaceholder": {
+      "message": "Имя закладки"
+   },
+   "bookmarks_bookmarkNameRequired": {
+      "message": "Укажите имя закладки."
+   },
+   "bookmarks_bookmarkRenamed": {
+      "message": "Закладка переименована"
+   },
+   "bookmarks_bookmarkRestored": {
+      "message": "Закладка восстановлена"
+   },
+   "bookmarks_bookmarkSaved": {
+      "message": "Добавлен \"{title}\" в папку."
+   },
+   "bookmarks_bookmarkUpdated": {
+      "message": "Закладка обновлена"
+   },
+   "bookmarks_cancel": {
+      "message": "Отмена"
+   },
+   "bookmarks_categoryCreated": {
+      "message": "Категория создана"
+   },
+   "bookmarks_categoryDeleted": {
+      "message": "Категория удалена"
+   },
+   "bookmarks_categoryNamePlaceholder": {
+      "message": "Название категории"
+   },
+   "bookmarks_categoryNameRequired": {
+      "message": "Укажите название категории."
+   },
+   "bookmarks_categoryRenamed": {
+      "message": "Категория переименована"
+   },
+   "bookmarks_categoryReordered": {
+      "message": "Порядок категорий обновлен."
+   },
+   "bookmarks_chooseIcon": {
+      "message": "Выберите значок папки"
+   },
+   "bookmarks_collapse": {
+      "message": "Крах"
+   },
+   "bookmarks_confirmDelete": {
+      "message": "Удалить"
+   },
+   "bookmarks_copyBookmarkUrl": {
+      "message": "Копировать URL"
+   },
+   "bookmarks_currencies": {
+      "message": "Валюты"
+   },
+   "bookmarks_deleteBookmark": {
+      "message": "Удалить закладку"
+   },
+   "bookmarks_deleteBookmarkMessage": {
+      "message": "Это навсегда удалит сохраненный поиск."
+   },
+   "bookmarks_deleteBookmarkTitle": {
+      "message": "Удалить закладку?"
+   },
+   "bookmarks_deleteCategory": {
+      "message": "Удалить категорию"
+   },
+   "bookmarks_deleteCategoryMessage": {
+      "message": "Закладки этой категории будут перемещены в корень папки."
+   },
+   "bookmarks_deleteCategoryTitle": {
+      "message": "Удалить категорию?"
+   },
+   "bookmarks_deleteFolder": {
+      "message": "Удалить папку"
+   },
+   "bookmarks_deleteFolderMessage": {
+      "message": "При этом папка и сохраненные результаты поиска будут удалены без возможности восстановления."
+   },
+   "bookmarks_deleteFolderTitle": {
+      "message": "Удалить папку?"
+   },
+   "bookmarks_duplicateBookmark": {
+      "message": "Дублировать закладку"
+   },
+   "bookmarks_duplicateFolder": {
+      "message": "Дублировать папку"
+   },
+   "bookmarks_emptyDescription": {
+      "message": "Сохраняйте наиболее часто используемые поисковые запросы по сделкам в папках, чтобы их можно было быстро открыть позже."
+   },
+   "bookmarks_emptyEyebrow": {
+      "message": "Закладки"
+   },
+   "bookmarks_emptyTitle": {
+      "message": "Создайте свою первую папку"
+   },
+   "bookmarks_expand": {
+      "message": "Расширять"
+   },
+   "bookmarks_exportFolder": {
+      "message": "Экспортировать папку"
+   },
+   "bookmarks_folderCreated": {
+      "message": "Папка создана"
+   },
+   "bookmarks_folderDeleted": {
+      "message": "Папка удалена"
+   },
+   "bookmarks_folderMoved": {
+      "message": "Порядок папок обновлен."
+   },
+   "bookmarks_folderNamePlaceholder": {
+      "message": "Имя папки"
+   },
+   "bookmarks_folderNameRequired": {
+      "message": "Укажите имя папки."
+   },
+   "bookmarks_folderRenamed": {
+      "message": "Папка переименована"
+   },
+   "bookmarks_loading": {
+      "message": "Загрузка…"
+   },
+   "bookmarks_markBookmarkComplete": {
+      "message": "Отметить как завершенное"
+   },
+   "bookmarks_markBookmarkPending": {
+      "message": "Отметить как ожидающее рассмотрения"
+   },
+   "bookmarks_moreActions": {
+      "message": "Дополнительные действия"
+   },
+   "bookmarks_moveBookmark": {
+      "message": "Переместить закладку"
+   },
+   "bookmarks_moveBookmarkDown": {
+      "message": "Двигаться вниз"
+   },
+   "bookmarks_moveBookmarkTo": {
+      "message": "Перейти к"
+   },
+   "bookmarks_moveBookmarkToRoot": {
+      "message": "корень папки"
+   },
+   "bookmarks_moveBookmarkUp": {
+      "message": "Вверх"
+   },
+   "bookmarks_moveCategoryDown": {
+      "message": "Переместить категорию вниз"
+   },
+   "bookmarks_moveCategoryUp": {
+      "message": "Переместить категорию вверх"
+   },
+   "bookmarks_moveFolderDown": {
+      "message": "Переместить папку вниз"
+   },
+   "bookmarks_moveFolderUp": {
+      "message": "Переместить папку вверх"
+   },
+   "bookmarks_new": {
+      "message": "Новый"
+   },
+   "bookmarks_newFolderTitle": {
+      "message": "Новая папка"
+   },
+   "bookmarks_noBookmarks": {
+      "message": "В этой папке нет закладок."
+   },
+   "bookmarks_noFolders": {
+      "message": "Папок пока нет."
+   },
+   "bookmarks_noIcon": {
+      "message": "Нет значка"
+   },
+   "bookmarks_openAllFailed": {
+      "message": "Не удалось открыть все поисковые запросы ({opened}/{count})."
+   },
+   "bookmarks_openAllNoBookmarks": {
+      "message": "Нет активных поисков для открытия."
+   },
+   "bookmarks_openAllOpenedTabs": {
+      "message": "Открыто поисковых запросов: {count} на фоновых вкладках."
+   },
+   "bookmarks_openBookmark": {
+      "message": "Открыть этот поиск"
+   },
+   "bookmarks_openBookmarkLive": {
+      "message": "Открыть живой поиск"
+   },
+   "bookmarks_openBookmarkNewTab": {
+      "message": "Открыть в новой вкладке"
+   },
+   "bookmarks_renameBookmark": {
+      "message": "Переименовать закладку"
+   },
+   "bookmarks_renameCategory": {
+      "message": "Переименовать категорию"
+   },
+   "bookmarks_renameFolder": {
+      "message": "Переименовать папку"
+   },
+   "bookmarks_reorderBookmark": {
+      "message": "Изменить порядок закладок"
+   },
+   "bookmarks_restoreArchivedBookmarks": {
+      "message": "Восстановить архивированные поисковые запросы"
+   },
+   "bookmarks_restoreBookmark": {
+      "message": "Восстановить закладку"
+   },
+   "bookmarks_restoreFolder": {
+      "message": "Восстановить папку"
+   },
+   "bookmarks_saveBookmark": {
+      "message": "Сохранить закладку"
+   },
+   "bookmarks_saveCategory": {
+      "message": "Сохранить категорию"
+   },
+   "bookmarks_saveCurrentSearch": {
+      "message": "Сохранить текущий поиск"
+   },
+   "bookmarks_saveCurrentSearchFailed": {
+      "message": "Не удалось сохранить поиск."
+   },
+   "bookmarks_saveCurrentSearchFallbackTitle": {
+      "message": "Торговля"
+   },
+   "bookmarks_saveCurrentSearchNotOnTradePage": {
+      "message": "Не на торговой странице."
+   },
+   "bookmarks_saveCurrentSearchPending": {
+      "message": "Сохранение…"
+   },
+   "bookmarks_saveCurrentSearchSelectFolder": {
+      "message": "Выберите папку для сохранения текущего поиска."
+   },
+   "bookmarks_saveFolder": {
+      "message": "Сохранить папку"
+   },
+   "bookmarks_showActiveFolders": {
+      "message": "Показать активные папки"
+   },
+   "bookmarks_showArchivedFolders": {
+      "message": "Показать заархивированные папки"
+   },
+   "bookmarks_uncategorized": {
+      "message": "Без категории"
+   },
+   "bookmarks_updateBookmark": {
+      "message": "Обновить текущий поиск"
+   },
+   "history_cancel": {
+      "message": "Отмена"
+   },
+   "history_clearAll": {
+      "message": "Очистить все"
+   },
+   "history_clearConfirm": {
+      "message": "Прозрачный"
+   },
+   "history_clearConfirmMessage": {
+      "message": "Удалить все сохраненные поисковые запросы?"
+   },
+   "history_clearConfirmTitle": {
+      "message": "Очистить историю"
+   },
+   "history_empty": {
+      "message": "Истории пока нет."
+   },
+   "history_error": {
+      "message": "Не удалось загрузить историю."
+   },
+   "history_loading": {
+      "message": "Загрузка истории…"
+   },
+   "history_older": {
+      "message": "Старше"
+   },
+   "history_open": {
+      "message": "Открыть поиск"
+   },
+   "history_retry": {
+      "message": "Повторить попытку"
+   },
+   "history_title": {
+      "message": "История"
+   },
+   "history_today": {
+      "message": "Сегодня"
+   },
+   "history_untitledSearch": {
+      "message": "Поиск без названия"
+   },
+   "history_yesterday": {
+      "message": "Вчера"
+   },
+   "pinned_clear": {
+      "message": "Очистить все"
+   },
+   "pinned_collapse": {
+      "message": "Крах"
+   },
+   "pinned_empty": {
+      "message": "Закрепленных элементов пока нет. Используйте кнопку «Закрепить» на результатах торговли."
+   },
+   "pinned_expand": {
+      "message": "Расширять"
+   },
+   "pinned_scrollTo": {
+      "message": "Прокрутите до"
+   },
+   "pinned_sessionNote": {
+      "message": "Закрепленные элементы удаляются, когда вы начинаете новый поиск или перезагружаете страницу."
+   },
+   "pinned_title": {
+      "message": "Закреплено"
+   },
+   "pinned_unpin": {
+      "message": "Открепить"
+   },
+   "search_tradeFallback": {
+      "message": "Поиск"
+   }
 }
