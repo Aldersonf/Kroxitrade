@@ -43,12 +43,10 @@
       "16": "/icon-16.png",
       "32": "/icon-32.png",
       "48": "/icon-48.png"
-   },
-   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvCxYx0ZBnp24OPrX5hOK2+O3pmpFBvCm5tJVmHK+OOJRPSwrCd0WrVi5Jvtoevjp7AKaF95r+A/zTcVAuFYD1ScZ8Z6V2DmBJoJ2brzc84XVjmL/SXk/MMmq+js+aQz7mVYM3EbTwxweva3S1GUPw+GSjBpGsCfPsJH1a0ziGXq4UXj9tJC/adFramCeLHJJUqu/oMhXJeNBmr0f96hg/dnxEqdBZ8k+RrSir1QBNrmxsZKp1HFxNttXoaPnUQdPPl548zVE4WTBqnyh08p1RipHNRJuXm5Jinyi+741VhNIWkUhe4iLY3HlBOgBbkzXfH+yXKUS+PvtMPXPPvc+OwIDAQAB",
+   },
    "manifest_version": 3,
    "name": "__MSG_appName__",
-   "permissions": [ "storage", "tabs", "alarms", "scripting" ],
-   "update_url": "https://clients2.google.com/service/update2/crx",
+   "permissions": [ "storage", "tabs", "alarms", "scripting" ],
    "version": "2.1.4",
    "version_name": "2.1.4+build.202612150034",
    "web_accessible_resources": [ {
