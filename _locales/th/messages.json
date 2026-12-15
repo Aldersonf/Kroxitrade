@@ -1,0 +1,368 @@
+{
+  "appName": {
+    "message": "Poe Trade Plus"
+  },
+  "appDesc": {
+    "message": "ปรับปรุงเว็บไซต์ค้าขาย Path of Exile ด้วยบุ๊กมาร์ก ประวัติ และเครื่องมือผลลัพธ์"
+  },
+  "actionTitle": {
+    "message": "Poe Trade Plus"
+  },
+  "search_tradeFallback": {
+    "message": "ค้นหา"
+  },
+  "history_untitledSearch": {
+    "message": "การค้นหาที่ไม่มีชื่อ"
+  },
+  "history_title": {
+    "message": "ประวัติศาสตร์"
+  },
+  "history_clearAll": {
+    "message": "เคลียร์ทั้งหมด"
+  },
+  "history_empty": {
+    "message": "ยังไม่มีประวัติ"
+  },
+  "history_loading": {
+    "message": "กำลังโหลดประวัติ..."
+  },
+  "history_error": {
+    "message": "ไม่สามารถโหลดประวัติได้"
+  },
+  "history_today": {
+    "message": "วันนี้"
+  },
+  "history_yesterday": {
+    "message": "เมื่อวาน"
+  },
+  "history_older": {
+    "message": "แก่กว่า"
+  },
+  "history_clearConfirmTitle": {
+    "message": "ล้างประวัติ"
+  },
+  "history_clearConfirmMessage": {
+    "message": "ล้างการค้นหาที่บันทึกไว้ทั้งหมดใช่ไหม"
+  },
+  "history_clearConfirm": {
+    "message": "ชัดเจน"
+  },
+  "history_cancel": {
+    "message": "ยกเลิก"
+  },
+  "history_open": {
+    "message": "เปิดการค้นหา"
+  },
+  "history_retry": {
+    "message": "ลองอีกครั้ง"
+  },
+  "pinned_title": {
+    "message": "ปักหมุดแล้ว"
+  },
+  "pinned_scrollTo": {
+    "message": "เลื่อนไปที่"
+  },
+  "pinned_unpin": {
+    "message": "เลิกปักหมุด"
+  },
+  "pinned_collapse": {
+    "message": "ทรุด"
+  },
+  "pinned_expand": {
+    "message": "ขยาย"
+  },
+  "pinned_clear": {
+    "message": "เคลียร์ทั้งหมด"
+  },
+  "pinned_empty": {
+    "message": "ยังไม่มีรายการที่ปักหมุด ใช้ปุ่มปักหมุดบนผลการเทรด"
+  },
+  "pinned_sessionNote": {
+    "message": "รายการที่ปักหมุดจะถูกล้างเมื่อคุณเริ่มการค้นหาใหม่หรือโหลดหน้าซ้ำ"
+  },
+  "bookmarks_new": {
+    "message": "ใหม่"
+  },
+  "bookmarks_newFolderTitle": {
+    "message": "โฟลเดอร์ใหม่"
+  },
+  "bookmarks_emptyEyebrow": {
+    "message": "บุ๊กมาร์ก"
+  },
+  "bookmarks_emptyTitle": {
+    "message": "สร้างโฟลเดอร์แรกของคุณ"
+  },
+  "bookmarks_emptyDescription": {
+    "message": "บันทึกการค้นหาการค้าที่ใช้บ่อยที่สุดในโฟลเดอร์เพื่อให้คุณสามารถเปิดใหม่ได้อย่างรวดเร็วในภายหลัง"
+  },
+  "bookmarks_folderNamePlaceholder": {
+    "message": "ชื่อโฟลเดอร์"
+  },
+  "bookmarks_folderNameRequired": {
+    "message": "ต้องระบุชื่อโฟลเดอร์"
+  },
+  "bookmarks_cancel": {
+    "message": "ยกเลิก"
+  },
+  "bookmarks_saveFolder": {
+    "message": "บันทึกโฟลเดอร์"
+  },
+  "bookmarks_chooseIcon": {
+    "message": "เลือกไอคอนโฟลเดอร์"
+  },
+  "bookmarks_noIcon": {
+    "message": "ไม่มีไอคอน"
+  },
+  "bookmarks_currencies": {
+    "message": "สกุลเงิน"
+  },
+  "bookmarks_ascendancies": {
+    "message": "อำนาจวาสนา"
+  },
+  "bookmarks_folderCreated": {
+    "message": "สร้างโฟลเดอร์แล้ว"
+  },
+  "bookmarks_folderRenamed": {
+    "message": "เปลี่ยนชื่อโฟลเดอร์แล้ว"
+  },
+  "bookmarks_folderDeleted": {
+    "message": "ลบโฟลเดอร์แล้ว"
+  },
+  "bookmarks_renameFolder": {
+    "message": "เปลี่ยนชื่อโฟลเดอร์"
+  },
+  "bookmarks_deleteFolder": {
+    "message": "ลบโฟลเดอร์"
+  },
+  "bookmarks_deleteFolderTitle": {
+    "message": "ลบโฟลเดอร์ใช่ไหม"
+  },
+  "bookmarks_deleteFolderMessage": {
+    "message": "การดำเนินการนี้จะลบโฟลเดอร์และการค้นหาที่บันทึกไว้อย่างถาวร"
+  },
+  "bookmarks_confirmDelete": {
+    "message": "ลบ"
+  },
+  "bookmarks_expand": {
+    "message": "ขยาย"
+  },
+  "bookmarks_exportFolder": {
+    "message": "ส่งออกโฟลเดอร์"
+  },
+  "bookmarks_duplicateFolder": {
+    "message": "โฟลเดอร์ซ้ำ"
+  },
+  "bookmarks_archiveCompleted": {
+    "message": "เก็บถาวรการค้นหาที่เสร็จสมบูรณ์"
+  },
+  "bookmarks_archiveFolder": {
+    "message": "เก็บถาวรทั้งโฟลเดอร์"
+  },
+  "bookmarks_restoreFolder": {
+    "message": "คืนค่าโฟลเดอร์"
+  },
+  "bookmarks_restoreArchivedBookmarks": {
+    "message": "คืนค่าการค้นหาที่เก็บถาวร"
+  },
+  "bookmarks_collapse": {
+    "message": "ทรุด"
+  },
+  "bookmarks_archived": {
+    "message": "เก็บถาวรแล้ว"
+  },
+  "bookmarks_showArchivedFolders": {
+    "message": "แสดงโฟลเดอร์ที่เก็บถาวร"
+  },
+  "bookmarks_showActiveFolders": {
+    "message": "แสดงโฟลเดอร์ที่ใช้งานอยู่"
+  },
+  "bookmarks_moveFolderUp": {
+    "message": "ย้ายโฟลเดอร์ขึ้น"
+  },
+  "bookmarks_moveFolderDown": {
+    "message": "ย้ายโฟลเดอร์ลง"
+  },
+  "bookmarks_folderMoved": {
+    "message": "อัปเดตลำดับโฟลเดอร์แล้ว"
+  },
+  "bookmarks_loading": {
+    "message": "กำลังโหลด..."
+  },
+  "bookmarks_noFolders": {
+    "message": "ยังไม่มีโฟลเดอร์"
+  },
+  "bookmarks_noBookmarks": {
+    "message": "ไม่มีบุ๊กมาร์กในโฟลเดอร์นี้"
+  },
+  "bookmarks_bookmarkNamePlaceholder": {
+    "message": "ชื่อบุ๊กมาร์ก"
+  },
+  "bookmarks_bookmarkNameRequired": {
+    "message": "ต้องระบุชื่อบุ๊กมาร์ก"
+  },
+  "bookmarks_renameBookmark": {
+    "message": "เปลี่ยนชื่อบุ๊กมาร์ก"
+  },
+  "bookmarks_saveBookmark": {
+    "message": "บันทึกบุ๊กมาร์ก"
+  },
+  "bookmarks_bookmarkSaved": {
+    "message": "เพิ่ม \"{title}\" ลงในโฟลเดอร์"
+  },
+  "bookmarks_saveCurrentSearch": {
+    "message": "บันทึกการค้นหาปัจจุบัน"
+  },
+  "bookmarks_saveCurrentSearchPending": {
+    "message": "ประหยัด…"
+  },
+  "bookmarks_saveCurrentSearchNotOnTradePage": {
+    "message": "ไม่อยู่ในหน้าซื้อขาย"
+  },
+  "bookmarks_saveCurrentSearchSelectFolder": {
+    "message": "เลือกโฟลเดอร์เพื่อบันทึกการค้นหาปัจจุบัน"
+  },
+  "bookmarks_saveCurrentSearchFallbackTitle": {
+    "message": "ซื้อขาย"
+  },
+  "bookmarks_saveCurrentSearchFailed": {
+    "message": "ไม่สามารถบันทึกการค้นหา"
+  },
+  "bookmarks_bookmarkRenamed": {
+    "message": "เปลี่ยนชื่อบุ๊กมาร์กแล้ว"
+  },
+  "bookmarks_deleteBookmark": {
+    "message": "ลบบุ๊กมาร์ก"
+  },
+  "bookmarks_deleteBookmarkTitle": {
+    "message": "ลบบุ๊กมาร์กใช่ไหม"
+  },
+  "bookmarks_deleteBookmarkMessage": {
+    "message": "การดำเนินการนี้จะลบการค้นหาที่บันทึกไว้อย่างถาวร"
+  },
+  "bookmarks_bookmarkDeleted": {
+    "message": "ลบบุ๊กมาร์กแล้ว"
+  },
+  "bookmarks_duplicateBookmark": {
+    "message": "บุ๊คมาร์คซ้ำ"
+  },
+  "bookmarks_bookmarkDuplicated": {
+    "message": "บุ๊กมาร์กซ้ำแล้ว"
+  },
+  "bookmarks_bookmarkMoved": {
+    "message": "ย้ายบุ๊กมาร์กแล้ว"
+  },
+  "bookmarks_reorderBookmark": {
+    "message": "เรียงลำดับบุ๊กมาร์กใหม่"
+  },
+  "bookmarks_moveBookmark": {
+    "message": "ย้ายบุ๊กมาร์ก"
+  },
+  "bookmarks_moveBookmarkTo": {
+    "message": "ย้ายไปที่"
+  },
+  "bookmarks_moveBookmarkToRoot": {
+    "message": "รูทโฟลเดอร์"
+  },
+  "bookmarks_moveBookmarkUp": {
+    "message": "เลื่อนขึ้น"
+  },
+  "bookmarks_moveBookmarkDown": {
+    "message": "เลื่อนลง"
+  },
+  "bookmarks_archiveBookmark": {
+    "message": "เก็บบุ๊คมาร์ค"
+  },
+  "bookmarks_restoreBookmark": {
+    "message": "คืนค่าบุ๊กมาร์ก"
+  },
+  "bookmarks_bookmarkArchived": {
+    "message": "เก็บบุ๊กมาร์กแล้ว"
+  },
+  "bookmarks_bookmarkRestored": {
+    "message": "กู้คืนบุ๊กมาร์กแล้ว"
+  },
+  "bookmarks_updateBookmark": {
+    "message": "อัปเดตเป็นการค้นหาปัจจุบัน"
+  },
+  "bookmarks_bookmarkLocationUnavailable": {
+    "message": "ตำแหน่งการค้าปัจจุบันไม่พร้อมใช้งาน"
+  },
+  "bookmarks_bookmarkUpdated": {
+    "message": "อัปเดตบุ๊กมาร์กแล้ว"
+  },
+  "bookmarks_moreActions": {
+    "message": "การดำเนินการเพิ่มเติม"
+  },
+  "bookmarks_openBookmark": {
+    "message": "เปิดการค้นหานี้"
+  },
+  "bookmarks_copyBookmarkUrl": {
+    "message": "คัดลอก URL"
+  },
+  "bookmarks_openBookmarkNewTab": {
+    "message": "เปิดในแท็บใหม่"
+  },
+  "bookmarks_openBookmarkLive": {
+    "message": "เปิดการค้นหาสด"
+  },
+  "bookmarks_openAllNoBookmarks": {
+    "message": "ไม่มีการค้นหาที่เปิดอยู่"
+  },
+  "bookmarks_openAllOpenedTabs": {
+    "message": "เปิดการค้นหา {count} รายการในแท็บพื้นหลัง"
+  },
+  "bookmarks_openAllFailed": {
+    "message": "ไม่สามารถเปิดการค้นหาทั้งหมดได้ ({opened}/{count})"
+  },
+  "bookmarks_markBookmarkComplete": {
+    "message": "ทำเครื่องหมายว่าเสร็จสมบูรณ์"
+  },
+  "bookmarks_markBookmarkPending": {
+    "message": "ทำเครื่องหมายว่ารอดำเนินการ"
+  },
+  "bookmarks_addCategory": {
+    "message": "เพิ่มหมวดหมู่"
+  },
+  "bookmarks_uncategorized": {
+    "message": "ไม่มีหมวดหมู่"
+  },
+  "bookmarks_categoryNamePlaceholder": {
+    "message": "ชื่อหมวดหมู่"
+  },
+  "bookmarks_categoryNameRequired": {
+    "message": "ต้องระบุชื่อหมวดหมู่"
+  },
+  "bookmarks_saveCategory": {
+    "message": "บันทึกหมวดหมู่"
+  },
+  "bookmarks_categoryCreated": {
+    "message": "สร้างหมวดหมู่แล้ว"
+  },
+  "bookmarks_categoryRenamed": {
+    "message": "เปลี่ยนชื่อหมวดหมู่แล้ว"
+  },
+  "bookmarks_categoryDeleted": {
+    "message": "ลบหมวดหมู่แล้ว"
+  },
+  "bookmarks_categoryReordered": {
+    "message": "อัปเดตลำดับหมวดหมู่แล้ว"
+  },
+  "bookmarks_deleteCategory": {
+    "message": "ลบหมวดหมู่"
+  },
+  "bookmarks_deleteCategoryTitle": {
+    "message": "ลบหมวดหมู่ใช่ไหม"
+  },
+  "bookmarks_deleteCategoryMessage": {
+    "message": "บุ๊กมาร์กในหมวดหมู่นี้จะย้ายไปที่รูทโฟลเดอร์"
+  },
+  "bookmarks_renameCategory": {
+    "message": "เปลี่ยนชื่อหมวดหมู่"
+  },
+  "bookmarks_moveCategoryUp": {
+    "message": "ย้ายหมวดหมู่ขึ้น"
+  },
+  "bookmarks_moveCategoryDown": {
+    "message": "ย้ายหมวดหมู่ลง"
+  }
+}

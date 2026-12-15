@@ -1,0 +1,368 @@
+{
+  "appName": {
+    "message": "Poe Trade Plus"
+  },
+  "appDesc": {
+    "message": "북마크, 기록 및 결과 도구를 사용하여 Path of Exile 거래 사이트를 개선합니다."
+  },
+  "actionTitle": {
+    "message": "Poe Trade Plus"
+  },
+  "search_tradeFallback": {
+    "message": "찾다"
+  },
+  "history_untitledSearch": {
+    "message": "제목 없는 검색"
+  },
+  "history_title": {
+    "message": "역사"
+  },
+  "history_clearAll": {
+    "message": "모두 지우기"
+  },
+  "history_empty": {
+    "message": "아직 기록이 없습니다."
+  },
+  "history_loading": {
+    "message": "기록 로드 중…"
+  },
+  "history_error": {
+    "message": "기록을 로드할 수 없습니다."
+  },
+  "history_today": {
+    "message": "오늘"
+  },
+  "history_yesterday": {
+    "message": "어제"
+  },
+  "history_older": {
+    "message": "이전"
+  },
+  "history_clearConfirmTitle": {
+    "message": "기록 지우기"
+  },
+  "history_clearConfirmMessage": {
+    "message": "저장된 검색을 모두 삭제하시겠습니까?"
+  },
+  "history_clearConfirm": {
+    "message": "분명한"
+  },
+  "history_cancel": {
+    "message": "취소"
+  },
+  "history_open": {
+    "message": "검색 열기"
+  },
+  "history_retry": {
+    "message": "다시 해 보다"
+  },
+  "pinned_title": {
+    "message": "고정됨"
+  },
+  "pinned_scrollTo": {
+    "message": "다음으로 스크롤"
+  },
+  "pinned_unpin": {
+    "message": "고정 해제"
+  },
+  "pinned_collapse": {
+    "message": "무너지다"
+  },
+  "pinned_expand": {
+    "message": "확장하다"
+  },
+  "pinned_clear": {
+    "message": "모두 지우기"
+  },
+  "pinned_empty": {
+    "message": "아직 고정된 항목이 없습니다. 거래 결과에 핀 버튼을 사용하세요."
+  },
+  "pinned_sessionNote": {
+    "message": "새 검색을 시작하거나 페이지를 다시 로드하면 고정된 항목이 지워집니다."
+  },
+  "bookmarks_new": {
+    "message": "새로운"
+  },
+  "bookmarks_newFolderTitle": {
+    "message": "새 폴더"
+  },
+  "bookmarks_emptyEyebrow": {
+    "message": "북마크"
+  },
+  "bookmarks_emptyTitle": {
+    "message": "첫 번째 폴더 만들기"
+  },
+  "bookmarks_emptyDescription": {
+    "message": "가장 많이 사용하는 거래 검색을 폴더에 저장하면 나중에 빠르게 다시 열 수 있습니다."
+  },
+  "bookmarks_folderNamePlaceholder": {
+    "message": "폴더 이름"
+  },
+  "bookmarks_folderNameRequired": {
+    "message": "폴더 이름이 필요합니다."
+  },
+  "bookmarks_cancel": {
+    "message": "취소"
+  },
+  "bookmarks_saveFolder": {
+    "message": "폴더 저장"
+  },
+  "bookmarks_chooseIcon": {
+    "message": "폴더 아이콘을 선택하세요"
+  },
+  "bookmarks_noIcon": {
+    "message": "아이콘 없음"
+  },
+  "bookmarks_currencies": {
+    "message": "통화"
+  },
+  "bookmarks_ascendancies": {
+    "message": "승천"
+  },
+  "bookmarks_folderCreated": {
+    "message": "폴더가 생성되었습니다."
+  },
+  "bookmarks_folderRenamed": {
+    "message": "폴더 이름이 변경됨"
+  },
+  "bookmarks_folderDeleted": {
+    "message": "폴더가 삭제되었습니다."
+  },
+  "bookmarks_renameFolder": {
+    "message": "폴더 이름 바꾸기"
+  },
+  "bookmarks_deleteFolder": {
+    "message": "폴더 삭제"
+  },
+  "bookmarks_deleteFolderTitle": {
+    "message": "폴더를 삭제하시겠습니까?"
+  },
+  "bookmarks_deleteFolderMessage": {
+    "message": "그러면 폴더와 저장된 검색이 영구적으로 삭제됩니다."
+  },
+  "bookmarks_confirmDelete": {
+    "message": "삭제"
+  },
+  "bookmarks_expand": {
+    "message": "확장하다"
+  },
+  "bookmarks_exportFolder": {
+    "message": "폴더 내보내기"
+  },
+  "bookmarks_duplicateFolder": {
+    "message": "폴더가 중복되었습니다."
+  },
+  "bookmarks_archiveCompleted": {
+    "message": "완료된 검색 보관"
+  },
+  "bookmarks_archiveFolder": {
+    "message": "전체 폴더 보관"
+  },
+  "bookmarks_restoreFolder": {
+    "message": "폴더 복원"
+  },
+  "bookmarks_restoreArchivedBookmarks": {
+    "message": "보관된 검색 복원"
+  },
+  "bookmarks_collapse": {
+    "message": "무너지다"
+  },
+  "bookmarks_archived": {
+    "message": "보관됨"
+  },
+  "bookmarks_showArchivedFolders": {
+    "message": "보관된 폴더 표시"
+  },
+  "bookmarks_showActiveFolders": {
+    "message": "활성 폴더 표시"
+  },
+  "bookmarks_moveFolderUp": {
+    "message": "폴더를 위로 이동"
+  },
+  "bookmarks_moveFolderDown": {
+    "message": "폴더를 아래로 이동"
+  },
+  "bookmarks_folderMoved": {
+    "message": "폴더 순서가 업데이트되었습니다."
+  },
+  "bookmarks_loading": {
+    "message": "로드 중…"
+  },
+  "bookmarks_noFolders": {
+    "message": "아직 폴더가 없습니다."
+  },
+  "bookmarks_noBookmarks": {
+    "message": "이 폴더에는 북마크가 없습니다."
+  },
+  "bookmarks_bookmarkNamePlaceholder": {
+    "message": "북마크 이름"
+  },
+  "bookmarks_bookmarkNameRequired": {
+    "message": "북마크 이름이 필요합니다."
+  },
+  "bookmarks_renameBookmark": {
+    "message": "북마크 이름 바꾸기"
+  },
+  "bookmarks_saveBookmark": {
+    "message": "북마크 저장"
+  },
+  "bookmarks_bookmarkSaved": {
+    "message": "폴더에 \"{title}\"을(를) 추가했습니다"
+  },
+  "bookmarks_saveCurrentSearch": {
+    "message": "현재 검색 저장"
+  },
+  "bookmarks_saveCurrentSearchPending": {
+    "message": "절약…"
+  },
+  "bookmarks_saveCurrentSearchNotOnTradePage": {
+    "message": "거래 페이지에 없습니다."
+  },
+  "bookmarks_saveCurrentSearchSelectFolder": {
+    "message": "현재 검색을 저장할 폴더를 선택하세요."
+  },
+  "bookmarks_saveCurrentSearchFallbackTitle": {
+    "message": "거래"
+  },
+  "bookmarks_saveCurrentSearchFailed": {
+    "message": "검색을 저장하지 못했습니다."
+  },
+  "bookmarks_bookmarkRenamed": {
+    "message": "북마크 이름이 변경됨"
+  },
+  "bookmarks_deleteBookmark": {
+    "message": "북마크 삭제"
+  },
+  "bookmarks_deleteBookmarkTitle": {
+    "message": "북마크를 삭제하시겠습니까?"
+  },
+  "bookmarks_deleteBookmarkMessage": {
+    "message": "이렇게 하면 저장된 검색이 영구적으로 삭제됩니다."
+  },
+  "bookmarks_bookmarkDeleted": {
+    "message": "북마크가 삭제되었습니다."
+  },
+  "bookmarks_duplicateBookmark": {
+    "message": "북마크가 중복되었습니다."
+  },
+  "bookmarks_bookmarkDuplicated": {
+    "message": "북마크가 중복되었습니다."
+  },
+  "bookmarks_bookmarkMoved": {
+    "message": "북마크가 이동되었습니다."
+  },
+  "bookmarks_reorderBookmark": {
+    "message": "북마크 재정렬"
+  },
+  "bookmarks_moveBookmark": {
+    "message": "북마크 이동"
+  },
+  "bookmarks_moveBookmarkTo": {
+    "message": "다음으로 이동"
+  },
+  "bookmarks_moveBookmarkToRoot": {
+    "message": "폴더 루트"
+  },
+  "bookmarks_moveBookmarkUp": {
+    "message": "위로 이동"
+  },
+  "bookmarks_moveBookmarkDown": {
+    "message": "아래로 이동"
+  },
+  "bookmarks_archiveBookmark": {
+    "message": "북마크 보관"
+  },
+  "bookmarks_restoreBookmark": {
+    "message": "북마크 복원"
+  },
+  "bookmarks_bookmarkArchived": {
+    "message": "북마크가 보관되었습니다."
+  },
+  "bookmarks_bookmarkRestored": {
+    "message": "북마크가 복원되었습니다."
+  },
+  "bookmarks_updateBookmark": {
+    "message": "현재 검색으로 업데이트"
+  },
+  "bookmarks_bookmarkLocationUnavailable": {
+    "message": "현재 거래 위치를 사용할 수 없습니다."
+  },
+  "bookmarks_bookmarkUpdated": {
+    "message": "북마크가 업데이트되었습니다."
+  },
+  "bookmarks_moreActions": {
+    "message": "추가 작업"
+  },
+  "bookmarks_openBookmark": {
+    "message": "이 검색 열기"
+  },
+  "bookmarks_copyBookmarkUrl": {
+    "message": "URL 복사"
+  },
+  "bookmarks_openBookmarkNewTab": {
+    "message": "새 탭에서 열기"
+  },
+  "bookmarks_openBookmarkLive": {
+    "message": "실시간 검색 열기"
+  },
+  "bookmarks_openAllNoBookmarks": {
+    "message": "열려는 활성 검색이 없습니다."
+  },
+  "bookmarks_openAllOpenedTabs": {
+    "message": "백그라운드 탭에서 {count}개의 검색을 열었습니다."
+  },
+  "bookmarks_openAllFailed": {
+    "message": "모든 검색을 열 수 없습니다({opened}/{count})."
+  },
+  "bookmarks_markBookmarkComplete": {
+    "message": "완료로 표시"
+  },
+  "bookmarks_markBookmarkPending": {
+    "message": "보류 중으로 표시"
+  },
+  "bookmarks_addCategory": {
+    "message": "카테고리 추가"
+  },
+  "bookmarks_uncategorized": {
+    "message": "분류되지 않음"
+  },
+  "bookmarks_categoryNamePlaceholder": {
+    "message": "카테고리 이름"
+  },
+  "bookmarks_categoryNameRequired": {
+    "message": "카테고리 이름이 필요합니다."
+  },
+  "bookmarks_saveCategory": {
+    "message": "카테고리 저장"
+  },
+  "bookmarks_categoryCreated": {
+    "message": "카테고리가 생성되었습니다."
+  },
+  "bookmarks_categoryRenamed": {
+    "message": "카테고리 이름이 변경됨"
+  },
+  "bookmarks_categoryDeleted": {
+    "message": "카테고리가 삭제되었습니다."
+  },
+  "bookmarks_categoryReordered": {
+    "message": "카테고리 순서가 업데이트되었습니다."
+  },
+  "bookmarks_deleteCategory": {
+    "message": "카테고리 삭제"
+  },
+  "bookmarks_deleteCategoryTitle": {
+    "message": "카테고리를 삭제하시겠습니까?"
+  },
+  "bookmarks_deleteCategoryMessage": {
+    "message": "이 카테고리의 북마크는 폴더 루트로 이동됩니다."
+  },
+  "bookmarks_renameCategory": {
+    "message": "카테고리 이름 바꾸기"
+  },
+  "bookmarks_moveCategoryUp": {
+    "message": "카테고리를 위로 이동"
+  },
+  "bookmarks_moveCategoryDown": {
+    "message": "카테고리를 아래로 이동"
+  }
+}

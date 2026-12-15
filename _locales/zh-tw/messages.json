@@ -1,0 +1,368 @@
+{
+  "appName": {
+    "message": "Poe Trade Plus"
+  },
+  "appDesc": {
+    "message": "透過書籤、歷史記錄和結果工具增強流亡黯道貿易網站。"
+  },
+  "actionTitle": {
+    "message": "Poe Trade Plus"
+  },
+  "search_tradeFallback": {
+    "message": "搜尋"
+  },
+  "history_untitledSearch": {
+    "message": "無標題搜尋"
+  },
+  "history_title": {
+    "message": "歷史"
+  },
+  "history_clearAll": {
+    "message": "全部清除"
+  },
+  "history_empty": {
+    "message": "還沒有歷史記錄。"
+  },
+  "history_loading": {
+    "message": "載入歷史記錄..."
+  },
+  "history_error": {
+    "message": "無法載入歷史記錄。"
+  },
+  "history_today": {
+    "message": "今天"
+  },
+  "history_yesterday": {
+    "message": "昨天"
+  },
+  "history_older": {
+    "message": "年長的"
+  },
+  "history_clearConfirmTitle": {
+    "message": "清除歷史記錄"
+  },
+  "history_clearConfirmMessage": {
+    "message": "清除所有已儲存的搜尋嗎？"
+  },
+  "history_clearConfirm": {
+    "message": "清除"
+  },
+  "history_cancel": {
+    "message": "取消"
+  },
+  "history_open": {
+    "message": "開啟搜尋"
+  },
+  "history_retry": {
+    "message": "重試"
+  },
+  "pinned_title": {
+    "message": "已固定"
+  },
+  "pinned_scrollTo": {
+    "message": "捲動到"
+  },
+  "pinned_unpin": {
+    "message": "取消固定"
+  },
+  "pinned_collapse": {
+    "message": "坍塌"
+  },
+  "pinned_expand": {
+    "message": "擴張"
+  },
+  "pinned_clear": {
+    "message": "全部清除"
+  },
+  "pinned_empty": {
+    "message": "還沒有固定的項目。使用交易結果上的固定按鈕。"
+  },
+  "pinned_sessionNote": {
+    "message": "當您開始新搜尋或重新載入頁面時，固定項目將被清除。"
+  },
+  "bookmarks_new": {
+    "message": "新的"
+  },
+  "bookmarks_newFolderTitle": {
+    "message": "新建資料夾"
+  },
+  "bookmarks_emptyEyebrow": {
+    "message": "書籤"
+  },
+  "bookmarks_emptyTitle": {
+    "message": "建立您的第一個資料夾"
+  },
+  "bookmarks_emptyDescription": {
+    "message": "將您最常用的貿易搜尋保存在資料夾中，以便您稍後可以快速重新開啟它們。"
+  },
+  "bookmarks_folderNamePlaceholder": {
+    "message": "資料夾名稱"
+  },
+  "bookmarks_folderNameRequired": {
+    "message": "資料夾名稱為必填項。"
+  },
+  "bookmarks_cancel": {
+    "message": "取消"
+  },
+  "bookmarks_saveFolder": {
+    "message": "儲存資料夾"
+  },
+  "bookmarks_chooseIcon": {
+    "message": "選擇一個資料夾圖標"
+  },
+  "bookmarks_noIcon": {
+    "message": "無圖示"
+  },
+  "bookmarks_currencies": {
+    "message": "貨幣"
+  },
+  "bookmarks_ascendancies": {
+    "message": "優勢"
+  },
+  "bookmarks_folderCreated": {
+    "message": "資料夾已建立"
+  },
+  "bookmarks_folderRenamed": {
+    "message": "資料夾已重新命名"
+  },
+  "bookmarks_folderDeleted": {
+    "message": "資料夾已刪除"
+  },
+  "bookmarks_renameFolder": {
+    "message": "重新命名資料夾"
+  },
+  "bookmarks_deleteFolder": {
+    "message": "刪除資料夾"
+  },
+  "bookmarks_deleteFolderTitle": {
+    "message": "刪除資料夾？"
+  },
+  "bookmarks_deleteFolderMessage": {
+    "message": "這將永久刪除該資料夾及其已儲存的搜尋。"
+  },
+  "bookmarks_confirmDelete": {
+    "message": "刪除"
+  },
+  "bookmarks_expand": {
+    "message": "擴張"
+  },
+  "bookmarks_exportFolder": {
+    "message": "匯出資料夾"
+  },
+  "bookmarks_duplicateFolder": {
+    "message": "重複資料夾"
+  },
+  "bookmarks_archiveCompleted": {
+    "message": "存檔已完成的搜索"
+  },
+  "bookmarks_archiveFolder": {
+    "message": "存檔整個資料夾"
+  },
+  "bookmarks_restoreFolder": {
+    "message": "恢復資料夾"
+  },
+  "bookmarks_restoreArchivedBookmarks": {
+    "message": "恢復存檔的搜尋"
+  },
+  "bookmarks_collapse": {
+    "message": "坍塌"
+  },
+  "bookmarks_archived": {
+    "message": "已存檔"
+  },
+  "bookmarks_showArchivedFolders": {
+    "message": "顯示存檔資料夾"
+  },
+  "bookmarks_showActiveFolders": {
+    "message": "顯示活動資料夾"
+  },
+  "bookmarks_moveFolderUp": {
+    "message": "上移資料夾"
+  },
+  "bookmarks_moveFolderDown": {
+    "message": "下移資料夾"
+  },
+  "bookmarks_folderMoved": {
+    "message": "資料夾順序已更新"
+  },
+  "bookmarks_loading": {
+    "message": "載入中…"
+  },
+  "bookmarks_noFolders": {
+    "message": "還沒有資料夾。"
+  },
+  "bookmarks_noBookmarks": {
+    "message": "此資料夾中沒有書籤。"
+  },
+  "bookmarks_bookmarkNamePlaceholder": {
+    "message": "書籤名稱"
+  },
+  "bookmarks_bookmarkNameRequired": {
+    "message": "書籤名稱為必填項。"
+  },
+  "bookmarks_renameBookmark": {
+    "message": "重新命名書籤"
+  },
+  "bookmarks_saveBookmark": {
+    "message": "儲存書籤"
+  },
+  "bookmarks_bookmarkSaved": {
+    "message": "將“{title}”加入到資料夾"
+  },
+  "bookmarks_saveCurrentSearch": {
+    "message": "儲存目前搜尋"
+  },
+  "bookmarks_saveCurrentSearchPending": {
+    "message": "保存…"
+  },
+  "bookmarks_saveCurrentSearchNotOnTradePage": {
+    "message": "不在交易頁面上。"
+  },
+  "bookmarks_saveCurrentSearchSelectFolder": {
+    "message": "選擇一個資料夾來儲存目前搜尋。"
+  },
+  "bookmarks_saveCurrentSearchFallbackTitle": {
+    "message": "貿易"
+  },
+  "bookmarks_saveCurrentSearchFailed": {
+    "message": "無法儲存搜尋"
+  },
+  "bookmarks_bookmarkRenamed": {
+    "message": "書籤已重新命名"
+  },
+  "bookmarks_deleteBookmark": {
+    "message": "刪除書籤"
+  },
+  "bookmarks_deleteBookmarkTitle": {
+    "message": "刪除書籤？"
+  },
+  "bookmarks_deleteBookmarkMessage": {
+    "message": "這將永久刪除已儲存的搜尋。"
+  },
+  "bookmarks_bookmarkDeleted": {
+    "message": "書籤已刪除"
+  },
+  "bookmarks_duplicateBookmark": {
+    "message": "重複的書籤"
+  },
+  "bookmarks_bookmarkDuplicated": {
+    "message": "書籤重複"
+  },
+  "bookmarks_bookmarkMoved": {
+    "message": "書籤已移動"
+  },
+  "bookmarks_reorderBookmark": {
+    "message": "重新排序書籤"
+  },
+  "bookmarks_moveBookmark": {
+    "message": "行動書籤"
+  },
+  "bookmarks_moveBookmarkTo": {
+    "message": "移至"
+  },
+  "bookmarks_moveBookmarkToRoot": {
+    "message": "資料夾根目錄"
+  },
+  "bookmarks_moveBookmarkUp": {
+    "message": "向上移動"
+  },
+  "bookmarks_moveBookmarkDown": {
+    "message": "下移"
+  },
+  "bookmarks_archiveBookmark": {
+    "message": "存檔書籤"
+  },
+  "bookmarks_restoreBookmark": {
+    "message": "恢復書籤"
+  },
+  "bookmarks_bookmarkArchived": {
+    "message": "書籤已存檔"
+  },
+  "bookmarks_bookmarkRestored": {
+    "message": "書籤已恢復"
+  },
+  "bookmarks_updateBookmark": {
+    "message": "更新到目前搜尋"
+  },
+  "bookmarks_bookmarkLocationUnavailable": {
+    "message": "目前交易地點不可用"
+  },
+  "bookmarks_bookmarkUpdated": {
+    "message": "書籤已更新"
+  },
+  "bookmarks_moreActions": {
+    "message": "更多行動"
+  },
+  "bookmarks_openBookmark": {
+    "message": "開啟此搜尋"
+  },
+  "bookmarks_copyBookmarkUrl": {
+    "message": "複製網址"
+  },
+  "bookmarks_openBookmarkNewTab": {
+    "message": "在新分頁中開啟"
+  },
+  "bookmarks_openBookmarkLive": {
+    "message": "開啟即時搜尋"
+  },
+  "bookmarks_openAllNoBookmarks": {
+    "message": "沒有可開啟的活動搜尋。"
+  },
+  "bookmarks_openAllOpenedTabs": {
+    "message": "在後台標籤頁中開啟了 {count} 次搜尋。"
+  },
+  "bookmarks_openAllFailed": {
+    "message": "無法開啟所有搜尋（{opened}/{count}）。"
+  },
+  "bookmarks_markBookmarkComplete": {
+    "message": "標記為完成"
+  },
+  "bookmarks_markBookmarkPending": {
+    "message": "標記為待處理"
+  },
+  "bookmarks_addCategory": {
+    "message": "新增類別"
+  },
+  "bookmarks_uncategorized": {
+    "message": "未分類"
+  },
+  "bookmarks_categoryNamePlaceholder": {
+    "message": "類別名稱"
+  },
+  "bookmarks_categoryNameRequired": {
+    "message": "類別名稱為必填項。"
+  },
+  "bookmarks_saveCategory": {
+    "message": "儲存類別"
+  },
+  "bookmarks_categoryCreated": {
+    "message": "類別已建立"
+  },
+  "bookmarks_categoryRenamed": {
+    "message": "類別已重新命名"
+  },
+  "bookmarks_categoryDeleted": {
+    "message": "類別已刪除"
+  },
+  "bookmarks_categoryReordered": {
+    "message": "類別訂單已更新"
+  },
+  "bookmarks_deleteCategory": {
+    "message": "刪除類別"
+  },
+  "bookmarks_deleteCategoryTitle": {
+    "message": "刪除類別？"
+  },
+  "bookmarks_deleteCategoryMessage": {
+    "message": "此類別中的書籤將移至資料夾根目錄。"
+  },
+  "bookmarks_renameCategory": {
+    "message": "重新命名類別"
+  },
+  "bookmarks_moveCategoryUp": {
+    "message": "上移類別"
+  },
+  "bookmarks_moveCategoryDown": {
+    "message": "下移類別"
+  }
+}

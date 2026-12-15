@@ -1,0 +1,368 @@
+{
+  "appName": {
+    "message": "Poe Trade Plus"
+  },
+  "appDesc": {
+    "message": "通过书签、历史记录和结果工具增强流放之路贸易网站。"
+  },
+  "actionTitle": {
+    "message": "Poe Trade Plus"
+  },
+  "search_tradeFallback": {
+    "message": "搜索"
+  },
+  "history_untitledSearch": {
+    "message": "无标题搜索"
+  },
+  "history_title": {
+    "message": "历史"
+  },
+  "history_clearAll": {
+    "message": "全部清除"
+  },
+  "history_empty": {
+    "message": "还没有历史记录。"
+  },
+  "history_loading": {
+    "message": "加载历史记录..."
+  },
+  "history_error": {
+    "message": "无法加载历史记录。"
+  },
+  "history_today": {
+    "message": "今天"
+  },
+  "history_yesterday": {
+    "message": "昨天"
+  },
+  "history_older": {
+    "message": "年长的"
+  },
+  "history_clearConfirmTitle": {
+    "message": "清除历史记录"
+  },
+  "history_clearConfirmMessage": {
+    "message": "清除所有已保存的搜索吗？"
+  },
+  "history_clearConfirm": {
+    "message": "清除"
+  },
+  "history_cancel": {
+    "message": "取消"
+  },
+  "history_open": {
+    "message": "打开搜索"
+  },
+  "history_retry": {
+    "message": "重试"
+  },
+  "pinned_title": {
+    "message": "已固定"
+  },
+  "pinned_scrollTo": {
+    "message": "滚动到"
+  },
+  "pinned_unpin": {
+    "message": "取消固定"
+  },
+  "pinned_collapse": {
+    "message": "坍塌"
+  },
+  "pinned_expand": {
+    "message": "扩张"
+  },
+  "pinned_clear": {
+    "message": "全部清除"
+  },
+  "pinned_empty": {
+    "message": "还没有固定的项目。使用交易结果上的固定按钮。"
+  },
+  "pinned_sessionNote": {
+    "message": "当您开始新搜索或重新加载页面时，固定项目将被清除。"
+  },
+  "bookmarks_new": {
+    "message": "新的"
+  },
+  "bookmarks_newFolderTitle": {
+    "message": "新建文件夹"
+  },
+  "bookmarks_emptyEyebrow": {
+    "message": "书签"
+  },
+  "bookmarks_emptyTitle": {
+    "message": "创建您的第一个文件夹"
+  },
+  "bookmarks_emptyDescription": {
+    "message": "将您最常用的贸易搜索保存在文件夹中，以便您稍后可以快速重新打开它们。"
+  },
+  "bookmarks_folderNamePlaceholder": {
+    "message": "文件夹名称"
+  },
+  "bookmarks_folderNameRequired": {
+    "message": "文件夹名称为必填项。"
+  },
+  "bookmarks_cancel": {
+    "message": "取消"
+  },
+  "bookmarks_saveFolder": {
+    "message": "保存文件夹"
+  },
+  "bookmarks_chooseIcon": {
+    "message": "选择一个文件夹图标"
+  },
+  "bookmarks_noIcon": {
+    "message": "无图标"
+  },
+  "bookmarks_currencies": {
+    "message": "货币"
+  },
+  "bookmarks_ascendancies": {
+    "message": "优势"
+  },
+  "bookmarks_folderCreated": {
+    "message": "文件夹已创建"
+  },
+  "bookmarks_folderRenamed": {
+    "message": "文件夹已重命名"
+  },
+  "bookmarks_folderDeleted": {
+    "message": "文件夹已删除"
+  },
+  "bookmarks_renameFolder": {
+    "message": "重命名文件夹"
+  },
+  "bookmarks_deleteFolder": {
+    "message": "删除文件夹"
+  },
+  "bookmarks_deleteFolderTitle": {
+    "message": "删除文件夹？"
+  },
+  "bookmarks_deleteFolderMessage": {
+    "message": "这将永久删除该文件夹及其保存的搜索。"
+  },
+  "bookmarks_confirmDelete": {
+    "message": "删除"
+  },
+  "bookmarks_expand": {
+    "message": "扩张"
+  },
+  "bookmarks_exportFolder": {
+    "message": "导出文件夹"
+  },
+  "bookmarks_duplicateFolder": {
+    "message": "重复文件夹"
+  },
+  "bookmarks_archiveCompleted": {
+    "message": "存档已完成的搜索"
+  },
+  "bookmarks_archiveFolder": {
+    "message": "存档整个文件夹"
+  },
+  "bookmarks_restoreFolder": {
+    "message": "恢复文件夹"
+  },
+  "bookmarks_restoreArchivedBookmarks": {
+    "message": "恢复存档的搜索"
+  },
+  "bookmarks_collapse": {
+    "message": "坍塌"
+  },
+  "bookmarks_archived": {
+    "message": "已存档"
+  },
+  "bookmarks_showArchivedFolders": {
+    "message": "显示存档文件夹"
+  },
+  "bookmarks_showActiveFolders": {
+    "message": "显示活动文件夹"
+  },
+  "bookmarks_moveFolderUp": {
+    "message": "上移文件夹"
+  },
+  "bookmarks_moveFolderDown": {
+    "message": "下移文件夹"
+  },
+  "bookmarks_folderMoved": {
+    "message": "文件夹顺序已更新"
+  },
+  "bookmarks_loading": {
+    "message": "加载中…"
+  },
+  "bookmarks_noFolders": {
+    "message": "还没有文件夹。"
+  },
+  "bookmarks_noBookmarks": {
+    "message": "此文件夹中没有书签。"
+  },
+  "bookmarks_bookmarkNamePlaceholder": {
+    "message": "书签名称"
+  },
+  "bookmarks_bookmarkNameRequired": {
+    "message": "书签名称为必填项。"
+  },
+  "bookmarks_renameBookmark": {
+    "message": "重命名书签"
+  },
+  "bookmarks_saveBookmark": {
+    "message": "保存书签"
+  },
+  "bookmarks_bookmarkSaved": {
+    "message": "将“{title}”添加到文件夹"
+  },
+  "bookmarks_saveCurrentSearch": {
+    "message": "保存当前搜索"
+  },
+  "bookmarks_saveCurrentSearchPending": {
+    "message": "保存…"
+  },
+  "bookmarks_saveCurrentSearchNotOnTradePage": {
+    "message": "不在交易页面上。"
+  },
+  "bookmarks_saveCurrentSearchSelectFolder": {
+    "message": "选择一个文件夹来保存当前搜索。"
+  },
+  "bookmarks_saveCurrentSearchFallbackTitle": {
+    "message": "贸易"
+  },
+  "bookmarks_saveCurrentSearchFailed": {
+    "message": "无法保存搜索"
+  },
+  "bookmarks_bookmarkRenamed": {
+    "message": "书签已重命名"
+  },
+  "bookmarks_deleteBookmark": {
+    "message": "删除书签"
+  },
+  "bookmarks_deleteBookmarkTitle": {
+    "message": "删除书签？"
+  },
+  "bookmarks_deleteBookmarkMessage": {
+    "message": "这将永久删除已保存的搜索。"
+  },
+  "bookmarks_bookmarkDeleted": {
+    "message": "书签已删除"
+  },
+  "bookmarks_duplicateBookmark": {
+    "message": "重复的书签"
+  },
+  "bookmarks_bookmarkDuplicated": {
+    "message": "书签重复"
+  },
+  "bookmarks_bookmarkMoved": {
+    "message": "书签已移动"
+  },
+  "bookmarks_reorderBookmark": {
+    "message": "重新排序书签"
+  },
+  "bookmarks_moveBookmark": {
+    "message": "移动书签"
+  },
+  "bookmarks_moveBookmarkTo": {
+    "message": "移至"
+  },
+  "bookmarks_moveBookmarkToRoot": {
+    "message": "文件夹根目录"
+  },
+  "bookmarks_moveBookmarkUp": {
+    "message": "向上移动"
+  },
+  "bookmarks_moveBookmarkDown": {
+    "message": "下移"
+  },
+  "bookmarks_archiveBookmark": {
+    "message": "存档书签"
+  },
+  "bookmarks_restoreBookmark": {
+    "message": "恢复书签"
+  },
+  "bookmarks_bookmarkArchived": {
+    "message": "书签已存档"
+  },
+  "bookmarks_bookmarkRestored": {
+    "message": "书签已恢复"
+  },
+  "bookmarks_updateBookmark": {
+    "message": "更新到当前搜索"
+  },
+  "bookmarks_bookmarkLocationUnavailable": {
+    "message": "当前交易地点不可用"
+  },
+  "bookmarks_bookmarkUpdated": {
+    "message": "书签已更新"
+  },
+  "bookmarks_moreActions": {
+    "message": "更多行动"
+  },
+  "bookmarks_openBookmark": {
+    "message": "打开此搜索"
+  },
+  "bookmarks_copyBookmarkUrl": {
+    "message": "复制网址"
+  },
+  "bookmarks_openBookmarkNewTab": {
+    "message": "在新选项卡中打开"
+  },
+  "bookmarks_openBookmarkLive": {
+    "message": "打开实时搜索"
+  },
+  "bookmarks_openAllNoBookmarks": {
+    "message": "没有可打开的活动搜索。"
+  },
+  "bookmarks_openAllOpenedTabs": {
+    "message": "在后台标签页中打开了 {count} 次搜索。"
+  },
+  "bookmarks_openAllFailed": {
+    "message": "无法打开所有搜索（{opened}/{count}）。"
+  },
+  "bookmarks_markBookmarkComplete": {
+    "message": "标记为完成"
+  },
+  "bookmarks_markBookmarkPending": {
+    "message": "标记为待处理"
+  },
+  "bookmarks_addCategory": {
+    "message": "添加类别"
+  },
+  "bookmarks_uncategorized": {
+    "message": "未分类"
+  },
+  "bookmarks_categoryNamePlaceholder": {
+    "message": "类别名称"
+  },
+  "bookmarks_categoryNameRequired": {
+    "message": "类别名称为必填项。"
+  },
+  "bookmarks_saveCategory": {
+    "message": "保存类别"
+  },
+  "bookmarks_categoryCreated": {
+    "message": "类别已创建"
+  },
+  "bookmarks_categoryRenamed": {
+    "message": "类别已重命名"
+  },
+  "bookmarks_categoryDeleted": {
+    "message": "类别已删除"
+  },
+  "bookmarks_categoryReordered": {
+    "message": "类别订单已更新"
+  },
+  "bookmarks_deleteCategory": {
+    "message": "删除类别"
+  },
+  "bookmarks_deleteCategoryTitle": {
+    "message": "删除类别？"
+  },
+  "bookmarks_deleteCategoryMessage": {
+    "message": "此类别中的书签将移至文件夹根目录。"
+  },
+  "bookmarks_renameCategory": {
+    "message": "重命名类别"
+  },
+  "bookmarks_moveCategoryUp": {
+    "message": "上移类别"
+  },
+  "bookmarks_moveCategoryDown": {
+    "message": "下移类别"
+  }
+}

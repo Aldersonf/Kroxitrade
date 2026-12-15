@@ -1,0 +1,368 @@
+{
+  "appName": {
+    "message": "Poe Trade Plus"
+  },
+  "appDesc": {
+    "message": "Aprimora o site de comércio do Path of Exile com marcadores, histórico e ferramentas de resultados."
+  },
+  "actionTitle": {
+    "message": "Poe Trade Plus"
+  },
+  "search_tradeFallback": {
+    "message": "Procurar"
+  },
+  "history_untitledSearch": {
+    "message": "Pesquisa sem título"
+  },
+  "history_title": {
+    "message": "História"
+  },
+  "history_clearAll": {
+    "message": "Limpar tudo"
+  },
+  "history_empty": {
+    "message": "Ainda não há história."
+  },
+  "history_loading": {
+    "message": "Carregando histórico…"
+  },
+  "history_error": {
+    "message": "Não foi possível carregar o histórico."
+  },
+  "history_today": {
+    "message": "Hoje"
+  },
+  "history_yesterday": {
+    "message": "Ontem"
+  },
+  "history_older": {
+    "message": "Mais velho"
+  },
+  "history_clearConfirmTitle": {
+    "message": "Limpar histórico"
+  },
+  "history_clearConfirmMessage": {
+    "message": "Limpar todas as pesquisas salvas?"
+  },
+  "history_clearConfirm": {
+    "message": "Claro"
+  },
+  "history_cancel": {
+    "message": "Cancelar"
+  },
+  "history_open": {
+    "message": "Abrir pesquisa"
+  },
+  "history_retry": {
+    "message": "Tentar novamente"
+  },
+  "pinned_title": {
+    "message": "Fixado"
+  },
+  "pinned_scrollTo": {
+    "message": "Role até"
+  },
+  "pinned_unpin": {
+    "message": "Liberar"
+  },
+  "pinned_collapse": {
+    "message": "Colapso"
+  },
+  "pinned_expand": {
+    "message": "Expandir"
+  },
+  "pinned_clear": {
+    "message": "Limpar tudo"
+  },
+  "pinned_empty": {
+    "message": "Ainda não há itens fixados. Use o botão Fixar nos resultados comerciais."
+  },
+  "pinned_sessionNote": {
+    "message": "Os itens fixados são apagados quando você inicia uma nova pesquisa ou recarrega a página."
+  },
+  "bookmarks_new": {
+    "message": "Novo"
+  },
+  "bookmarks_newFolderTitle": {
+    "message": "Nova pasta"
+  },
+  "bookmarks_emptyEyebrow": {
+    "message": "Favoritos"
+  },
+  "bookmarks_emptyTitle": {
+    "message": "Crie sua primeira pasta"
+  },
+  "bookmarks_emptyDescription": {
+    "message": "Salve suas pesquisas comerciais mais usadas em pastas para que você possa reabri-las rapidamente mais tarde."
+  },
+  "bookmarks_folderNamePlaceholder": {
+    "message": "Nome da pasta"
+  },
+  "bookmarks_folderNameRequired": {
+    "message": "O nome da pasta é obrigatório."
+  },
+  "bookmarks_cancel": {
+    "message": "Cancelar"
+  },
+  "bookmarks_saveFolder": {
+    "message": "Salvar pasta"
+  },
+  "bookmarks_chooseIcon": {
+    "message": "Escolha um ícone de pasta"
+  },
+  "bookmarks_noIcon": {
+    "message": "Nenhum ícone"
+  },
+  "bookmarks_currencies": {
+    "message": "Moedas"
+  },
+  "bookmarks_ascendancies": {
+    "message": "Ascendências"
+  },
+  "bookmarks_folderCreated": {
+    "message": "Pasta criada"
+  },
+  "bookmarks_folderRenamed": {
+    "message": "Pasta renomeada"
+  },
+  "bookmarks_folderDeleted": {
+    "message": "Pasta excluída"
+  },
+  "bookmarks_renameFolder": {
+    "message": "Renomear pasta"
+  },
+  "bookmarks_deleteFolder": {
+    "message": "Excluir pasta"
+  },
+  "bookmarks_deleteFolderTitle": {
+    "message": "Excluir pasta?"
+  },
+  "bookmarks_deleteFolderMessage": {
+    "message": "Isso exclui permanentemente a pasta e suas pesquisas salvas."
+  },
+  "bookmarks_confirmDelete": {
+    "message": "Excluir"
+  },
+  "bookmarks_expand": {
+    "message": "Expandir"
+  },
+  "bookmarks_exportFolder": {
+    "message": "Pasta de exportação"
+  },
+  "bookmarks_duplicateFolder": {
+    "message": "Pasta duplicada"
+  },
+  "bookmarks_archiveCompleted": {
+    "message": "Arquivar pesquisas concluídas"
+  },
+  "bookmarks_archiveFolder": {
+    "message": "Arquivar a pasta inteira"
+  },
+  "bookmarks_restoreFolder": {
+    "message": "Restaurar pasta"
+  },
+  "bookmarks_restoreArchivedBookmarks": {
+    "message": "Restaurar pesquisas arquivadas"
+  },
+  "bookmarks_collapse": {
+    "message": "Colapso"
+  },
+  "bookmarks_archived": {
+    "message": "Arquivado"
+  },
+  "bookmarks_showArchivedFolders": {
+    "message": "Mostrar pastas arquivadas"
+  },
+  "bookmarks_showActiveFolders": {
+    "message": "Mostrar pastas ativas"
+  },
+  "bookmarks_moveFolderUp": {
+    "message": "Mover pasta para cima"
+  },
+  "bookmarks_moveFolderDown": {
+    "message": "Mover pasta para baixo"
+  },
+  "bookmarks_folderMoved": {
+    "message": "Ordem das pastas atualizada"
+  },
+  "bookmarks_loading": {
+    "message": "Carregando…"
+  },
+  "bookmarks_noFolders": {
+    "message": "Ainda não há pastas."
+  },
+  "bookmarks_noBookmarks": {
+    "message": "Não há favoritos nesta pasta."
+  },
+  "bookmarks_bookmarkNamePlaceholder": {
+    "message": "Nome do favorito"
+  },
+  "bookmarks_bookmarkNameRequired": {
+    "message": "O nome do marcador é obrigatório."
+  },
+  "bookmarks_renameBookmark": {
+    "message": "Renomear favorito"
+  },
+  "bookmarks_saveBookmark": {
+    "message": "Salvar favorito"
+  },
+  "bookmarks_bookmarkSaved": {
+    "message": "Adicionado \"{title}\" à pasta"
+  },
+  "bookmarks_saveCurrentSearch": {
+    "message": "Salvar pesquisa atual"
+  },
+  "bookmarks_saveCurrentSearchPending": {
+    "message": "Salvando…"
+  },
+  "bookmarks_saveCurrentSearchNotOnTradePage": {
+    "message": "Não em uma página comercial."
+  },
+  "bookmarks_saveCurrentSearchSelectFolder": {
+    "message": "Selecione uma pasta para salvar a pesquisa atual."
+  },
+  "bookmarks_saveCurrentSearchFallbackTitle": {
+    "message": "Troca"
+  },
+  "bookmarks_saveCurrentSearchFailed": {
+    "message": "Falha ao salvar a pesquisa"
+  },
+  "bookmarks_bookmarkRenamed": {
+    "message": "Marcador renomeado"
+  },
+  "bookmarks_deleteBookmark": {
+    "message": "Excluir favorito"
+  },
+  "bookmarks_deleteBookmarkTitle": {
+    "message": "Excluir favorito?"
+  },
+  "bookmarks_deleteBookmarkMessage": {
+    "message": "Isso exclui permanentemente a pesquisa salva."
+  },
+  "bookmarks_bookmarkDeleted": {
+    "message": "Favorito excluído"
+  },
+  "bookmarks_duplicateBookmark": {
+    "message": "Marcador duplicado"
+  },
+  "bookmarks_bookmarkDuplicated": {
+    "message": "Marcador duplicado"
+  },
+  "bookmarks_bookmarkMoved": {
+    "message": "Favorito movido"
+  },
+  "bookmarks_reorderBookmark": {
+    "message": "Reordenar marcador"
+  },
+  "bookmarks_moveBookmark": {
+    "message": "Mover favorito"
+  },
+  "bookmarks_moveBookmarkTo": {
+    "message": "Mover para"
+  },
+  "bookmarks_moveBookmarkToRoot": {
+    "message": "raiz da pasta"
+  },
+  "bookmarks_moveBookmarkUp": {
+    "message": "Subir"
+  },
+  "bookmarks_moveBookmarkDown": {
+    "message": "Mover para baixo"
+  },
+  "bookmarks_archiveBookmark": {
+    "message": "Marcador de arquivo"
+  },
+  "bookmarks_restoreBookmark": {
+    "message": "Restaurar favorito"
+  },
+  "bookmarks_bookmarkArchived": {
+    "message": "Marcador arquivado"
+  },
+  "bookmarks_bookmarkRestored": {
+    "message": "Marcador restaurado"
+  },
+  "bookmarks_updateBookmark": {
+    "message": "Atualizar para a pesquisa atual"
+  },
+  "bookmarks_bookmarkLocationUnavailable": {
+    "message": "O local comercial atual não está disponível"
+  },
+  "bookmarks_bookmarkUpdated": {
+    "message": "Marcador atualizado"
+  },
+  "bookmarks_moreActions": {
+    "message": "Mais ações"
+  },
+  "bookmarks_openBookmark": {
+    "message": "Abra esta pesquisa"
+  },
+  "bookmarks_copyBookmarkUrl": {
+    "message": "Copiar URL"
+  },
+  "bookmarks_openBookmarkNewTab": {
+    "message": "Abrir em nova aba"
+  },
+  "bookmarks_openBookmarkLive": {
+    "message": "Abrir pesquisa ao vivo"
+  },
+  "bookmarks_openAllNoBookmarks": {
+    "message": "Nenhuma pesquisa ativa para abrir."
+  },
+  "bookmarks_openAllOpenedTabs": {
+    "message": "{count} pesquisas abertas em guias em segundo plano."
+  },
+  "bookmarks_openAllFailed": {
+    "message": "Não foi possível abrir todas as pesquisas ({opened}/{count})."
+  },
+  "bookmarks_markBookmarkComplete": {
+    "message": "Marcar como concluído"
+  },
+  "bookmarks_markBookmarkPending": {
+    "message": "Marcar como pendente"
+  },
+  "bookmarks_addCategory": {
+    "message": "Adicionar categoria"
+  },
+  "bookmarks_uncategorized": {
+    "message": "Sem categoria"
+  },
+  "bookmarks_categoryNamePlaceholder": {
+    "message": "Nome da categoria"
+  },
+  "bookmarks_categoryNameRequired": {
+    "message": "O nome da categoria é obrigatório."
+  },
+  "bookmarks_saveCategory": {
+    "message": "Salvar categoria"
+  },
+  "bookmarks_categoryCreated": {
+    "message": "Categoria criada"
+  },
+  "bookmarks_categoryRenamed": {
+    "message": "Categoria renomeada"
+  },
+  "bookmarks_categoryDeleted": {
+    "message": "Categoria excluída"
+  },
+  "bookmarks_categoryReordered": {
+    "message": "Ordem das categorias atualizada"
+  },
+  "bookmarks_deleteCategory": {
+    "message": "Excluir categoria"
+  },
+  "bookmarks_deleteCategoryTitle": {
+    "message": "Excluir categoria?"
+  },
+  "bookmarks_deleteCategoryMessage": {
+    "message": "Os marcadores nesta categoria serão movidos para a raiz da pasta."
+  },
+  "bookmarks_renameCategory": {
+    "message": "Renomear categoria"
+  },
+  "bookmarks_moveCategoryUp": {
+    "message": "Mover categoria para cima"
+  },
+  "bookmarks_moveCategoryDown": {
+    "message": "Mover categoria para baixo"
+  }
+}
