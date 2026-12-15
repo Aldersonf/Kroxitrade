@@ -51,7 +51,7 @@
    "version_name": "2.1.4+build.202612150034",
    "web_accessible_resources": [ {
       "matches": [ "https://*.pathofexile.com/*", "https://pathofexile.com/*", "https://*.pathofexile.tw/*", "https://pathofexile.tw/*", "https://*.pathofexile.com.tw/*", "https://pathofexile.com.tw/*", "https://poe.kakaogames.com/*", "https://poe2.kakaogames.com/*" ],
-      "resources": [ "data/tier-datasets/tier-index.json", "data/tier-datasets/poe1.json", "data/tier-datasets/poe2.json" ]
+      "resources": [ "data/tier-datasets/tier-index.json", "data/tier-datasets/poe1.json", "data/tier-datasets/poe2.json", "data/mod-pools/poe2.json" ]
    }, {
       "matches": [ "https://*.pathofexile.com.tw/*", "https://*.pathofexile.com/*", "https://*.pathofexile.tw/*", "https://pathofexile.com.tw/*", "https://pathofexile.com/*", "https://pathofexile.tw/*", "https://poe.kakaogames.com/*", "https://poe2.kakaogames.com/*" ],
       "resources": [ "content-scripts/trade-ui.css" ],
