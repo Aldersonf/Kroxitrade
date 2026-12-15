@@ -761,6 +761,24 @@ body.ptp-dev-poe2-copy-visible .row:hover > .left > button.copy {
   background: rgba(168,129,73,.2);
   color: #e2d4bb;
 }
+.ptp-tier-picker-menu .ptp-tier-picker-no-tier {
+  margin: 6px 9px 2px;
+  width: calc(100% - 18px);
+  padding: 6px 10px;
+  border: 1px solid rgba(170,78,68,.55);
+  border-radius: 4px;
+  background: rgba(150,52,46,.22);
+  color: #e0a89f;
+  text-align: center;
+  font-weight: 600;
+}
+.ptp-tier-picker-menu .ptp-tier-picker-no-tier:hover,
+.ptp-tier-picker-menu .ptp-tier-picker-no-tier.is-active,
+.ptp-tier-picker-menu .ptp-tier-picker-no-tier[aria-selected="true"] {
+  border-color: rgba(200,96,84,.8);
+  background: rgba(165,58,50,.38);
+  color: #f0c4bc;
+}
 .ptp-tier-picker-family-heading {
   margin: 4px 9px 2px;
   padding: 8px 1px 5px;
